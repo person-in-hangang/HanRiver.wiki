@@ -1,4 +1,4 @@
-### Fall Detection & Drown Prediction in Han River
+# Fall Detection & Drown Prediction in Han River
 
 ## Graduation Project
 
