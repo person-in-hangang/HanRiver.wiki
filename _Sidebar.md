@@ -3,3 +3,7 @@
 2. [Introduction](https://github.com/person-in-hangang/HanRiver/wiki/Introduction)
 3. [System Architecture](https://github.com/person-in-hangang/HanRiver/wiki/System-Architecture)
 4. [System Function](https://github.com/person-in-hangang/HanRiver/wiki/System-Function)
+
+## **Guide & API**
+1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Starting-Guide)
+2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/API-Documentation)
