@@ -3,6 +3,7 @@ Currently, Han River is also equipped with alarms to detect people who jump into
 Since the alarm does not even know the situation under the bridge, it is also unknown where a person fell.
 
 So we implemented this project to solve these problems.
+
 This project 
 1. increased reliability by allowing detector to detect only people.
 2. It also automatically detects and notifies people of falling even if they don't monitor them 24 hours a day.
