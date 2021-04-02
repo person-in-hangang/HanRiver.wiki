@@ -18,10 +18,10 @@ jdaslf;ldskjfl;a
 
 
 ## Marketing
-# market analysis
+### market analysis
 
-# target customer
+### target customer
 
-SWOT
+### SWOT
 
-Marketing Plan
+### Marketing Plan
