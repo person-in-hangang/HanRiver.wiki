@@ -1,3 +1,3 @@
-**<Technique>**
+**Technique**
 
-![](file:///C:/Users/chirs/Desktop/%EC%9D%B4%EB%AF%B8%EC%A7%801.JPG)
+![](https://github.com/person-in-hangang/HanRiver/issues/1#issue-855668270)
