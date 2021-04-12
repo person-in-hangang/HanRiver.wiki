@@ -30,7 +30,7 @@ The Han River is a popular resting place, but there are often people who make tr
 > * send pictures send from Camera 1 and Camera 2 to app
 > * send fallen time and fallen person's information to app
 
-<img src="https://user-images.githubusercontent.com/64126706/114375398-8f4a4480-9bbf-11eb-85ab-6177f744e257.png" width="300">
+<img src="https://user-images.githubusercontent.com/64126706/114375398-8f4a4480-9bbf-11eb-85ab-6177f744e257.png" width="400">
 <img src="https://user-images.githubusercontent.com/64126706/114375460-9f622400-9bbf-11eb-93c4-7aa2dafe05fe.png" width="180">
 
 
@@ -40,8 +40,8 @@ The Han River is a popular resting place, but there are often people who make tr
 > * record trajectory
 > * send picture to server
 
-<img src="https://user-images.githubusercontent.com/64126706/114376082-45ae2980-9bc0-11eb-8ea4-03c08d575980.png" width="300">
-<img src="https://user-images.githubusercontent.com/64126706/114375744-f36d0880-9bbf-11eb-84e1-e8a2154e8f1c.png" width="300">
+<img src="https://user-images.githubusercontent.com/64126706/114376082-45ae2980-9bc0-11eb-8ea4-03c08d575980.png" width="400">
+<img src="https://user-images.githubusercontent.com/64126706/114375744-f36d0880-9bbf-11eb-84e1-e8a2154e8f1c.png" width="400">
 
 
 
