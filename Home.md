@@ -21,7 +21,7 @@ The Han River is a popular resting place, but there are often people who make tr
 
 ![detect](https://user-images.githubusercontent.com/64126706/114375943-27482e00-9bc0-11eb-81b3-292386bf75b1.png) ![detect](https://user-images.githubusercontent.com/64126706/114375817-05e74200-9bc0-11eb-8a1f-d29a000c9250.png) ![detect](https://user-images.githubusercontent.com/64126706/114375996-34fdb380-9bc0-11eb-97be-5006d3e22687.png)
 
-***
+*
 2. Server
 
 * measure fallen person's height at picture sent by Camera 1
@@ -30,7 +30,7 @@ The Han River is a popular resting place, but there are often people who make tr
 
 ![server](https://user-images.githubusercontent.com/64126706/114375398-8f4a4480-9bbf-11eb-85ab-6177f744e257.png) ![server](https://user-images.githubusercontent.com/64126706/114375460-9f622400-9bbf-11eb-93c4-7aa2dafe05fe.png)
 
-***
+**
 3. Camera under the bridge (Camera 2)
 
 * tracking fallen person
