@@ -1,7 +1,3 @@
-# System Architecture
-
-***
-
 > ## Architecture
 
 * **Technique**
