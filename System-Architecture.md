@@ -1,21 +1,23 @@
 # Architecture
 
-> **Technique**
 
-![](https://user-images.githubusercontent.com/32676310/114359635-2529a380-9baf-11eb-94cd-b7d8ef83a4b0.JPG)
+![](https://user-images.githubusercontent.com/32676310/114366927-e0a20600-9bb6-11eb-90b8-28fc81bcfef4.JPG)
+***
+![](https://user-images.githubusercontent.com/32676310/114367044-016a5b80-9bb7-11eb-8e9e-6e83fb0167ab.JPG)
 
+_Server receives information & sends it to 119 App_
 
-> **Overview**
+### `Receive`
+> from Detection
+- Detected person's picture, bounding box coordinates
 
-![](https://user-images.githubusercontent.com/32676310/114360935-8ef67d00-9bb0-11eb-9d27-c10b1c4edd49.JPG) 
+> from Tracking
+- tracked person's picture(tracked path), tracked person's latitude & longitude
 
-> **Detail**
-
-![](https://user-images.githubusercontent.com/32676310/114361174-cb29dd80-9bb0-11eb-894b-6122150dee82.JPG)
-
-> **Notice**
-
-![](https://user-images.githubusercontent.com/32676310/114361318-f4e30480-9bb0-11eb-9028-199a902412f2.JPG)
+### `Send` 
+> to 119 App 
+- Detected person's picture, person's information (height..)
+- tracked person's picture(tracked path), tracked person's latitude & longitude
 
 ***
 
