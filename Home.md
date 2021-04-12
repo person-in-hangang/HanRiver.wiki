@@ -19,7 +19,7 @@ The Han River is a popular resting place, but there are often people who make tr
 > * recognize fallen person
 > * send picture to server
 
-![detect](https://user-images.githubusercontent.com/64126706/114375943-27482e00-9bc0-11eb-81b3-292386bf75b1.png)<img src="https://user-images.githubusercontent.com/64126706/114375943-27482e00-9bc0-11eb-81b3-292386bf75b1.png" width="48">{: width="300px" height="180px"}
+<img src="https://user-images.githubusercontent.com/64126706/114375943-27482e00-9bc0-11eb-81b3-292386bf75b1.png" width="300">
 ![detect](https://user-images.githubusercontent.com/64126706/114375996-34fdb380-9bc0-11eb-97be-5006d3e22687.png){: width="300" height="180"}
 
 
