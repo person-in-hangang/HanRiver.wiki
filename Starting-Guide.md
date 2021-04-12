@@ -1,6 +1,6 @@
 ## Start Guide
 
-~ 1. Install Android Studio on your computer.
+~~~ 1. Install Android Studio on your computer.
 
 ~ 2. Prepare 3 Android devices to run application.
 
