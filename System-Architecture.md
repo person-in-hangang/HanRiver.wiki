@@ -23,3 +23,6 @@ _Server receives information & sends it to 119 App_
 
 # Diagram
 
+Activity Diagram
+
+![](https://user-images.githubusercontent.com/32676310/114380019-8740d380-9bc4-11eb-9b8e-73b02f6b7376.png)
