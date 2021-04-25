@@ -53,5 +53,5 @@ The Han River is a popular resting place, but there are often people who make tr
 > * display graphs of fall information from the last 6 months
 
 <img src="https://user-images.githubusercontent.com/64126706/114375515-b0129a00-9bbf-11eb-8b9b-99572d24e415.png" width="200">
-<img src="https://user-images.githubusercontent.com/64126706/114375536-b7d23e80-9bbf-11eb-8fb2-f1f04a34023a.png" width="200">
+<img src="https://user-images.githubusercontent.com/64126706/115989892-96c80f80-a5fb-11eb-8514-0772f8b17c78.png" width="200">
 <img src="https://user-images.githubusercontent.com/64126706/114375587-ca4c7800-9bbf-11eb-8b9f-73c0432fd1ca.png" width="200">
