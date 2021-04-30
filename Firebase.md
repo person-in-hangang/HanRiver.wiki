@@ -4,7 +4,7 @@ Firebase is sdajkflsadkjflas
 ## Add Firebase to Android project
 
 ### Step 1. Create a Firebase project
-Make new project in [Firebase Console](https://console.firebase.google.com/).
+Make new project in [Firebase Console](https://console.firebase.google.com/)
 
 <img src="https://user-images.githubusercontent.com/64126706/116666400-e03aa500-a9d5-11eb-807c-13cc6da22777.png" width="300">
 
@@ -61,7 +61,7 @@ android {
 ```
 
 ### Step 4. Add Firebase SDKs to app
-1. Declare the **dependencies **for the Firebase products in app. (**build.gradle(App)**)
+1. Declare the **dependencies **for the Firebase products in app (**build.gradle(App)**)
 ```
 dependencies {
     ...
