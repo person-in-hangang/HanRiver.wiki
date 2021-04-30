@@ -4,10 +4,13 @@ Firebase is sdajkflsadkjflas
 ## Add Firebase to Android project
 
 ### Step 1. Create a Firebase project
+Make new project in [Firebase Console](https://console.firebase.google.com/).
 
-### Step 2. Register your App with Firebase
+<img src="https://user-images.githubusercontent.com/64126706/116666400-e03aa500-a9d5-11eb-807c-13cc6da22777.png" width="300">
 
-### Step 3. Add Firebase configuration File
+### Step 2. Register App with Firebase
+
+### Step 3. Add a Firebase configuration File
 1. Download **google-services.json** file
 
 2. Move the configuration file to the **app's module directory (app-level)**
@@ -50,8 +53,24 @@ android {
     buildToolsVersion "29.0.3"
 ```
 
-### Step 4. Add Firebase SDKs to your app
+### Step 4. Add Firebase SDKs to app
+1. dd
+```
+dependencies {
+    ...
 
+    implementation 'com.google.firebase:firebase-database:19.4.0'
+    ...
+}
+```
+
+2. Sync the app
 
 
 This explanation is [referenced](https://firebase.google.com/docs/android/setup?hl=ko).
+
+***
+## Firebase in Notice
+
+<.java>
+
