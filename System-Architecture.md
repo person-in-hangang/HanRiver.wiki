@@ -16,7 +16,7 @@ _Server receives information & sends it to 119 App_
 
 ### `Send` 
 > to 119 App 
-- Detected person's picture, person's information (height..)
+- Detected person's picture, person's height
 - tracked person's picture(tracked path), tracked person's latitude & longitude
 
 ***
