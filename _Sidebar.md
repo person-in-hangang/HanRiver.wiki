@@ -5,5 +5,15 @@
 4. [System Function](https://github.com/person-in-hangang/HanRiver/wiki/System-Function)
 
 ## **Guide & API**
+### Detection Camera
+1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Starting-Guide)
+2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/API-Documentation)
+### Tracking Camera
+1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Starting-Guide)
+2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/API-Documentation)
+### Server
+1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Starting-Guide)
+2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/API-Documentation)
+### Notice App
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Starting-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/API-Documentation)
