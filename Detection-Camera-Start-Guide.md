@@ -1,4 +1,9 @@
 # Android Object Detection - OpenCV and YOLO
+         Real time object detection Android application using OpenCV 4.1 and YOLO.
+
+         Author: Matteo Medioli
+
+         YOLO: https://pjreddie.com/darknet/yolo/
 # Socket programming & Google's FireBase 
 
 
