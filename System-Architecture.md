@@ -5,7 +5,7 @@
 ***
 ![](https://user-images.githubusercontent.com/32676310/114367044-016a5b80-9bb7-11eb-8e9e-6e83fb0167ab.JPG)
 
-_Server receives information & sends it to 119 App_
+**_Server receives information & processes information & sends it to 119 App_**
 
 ### `Receive`
 > from Detection
@@ -23,7 +23,7 @@ _Server receives information & sends it to 119 App_
 ### `Send` 
 > to 119 App 
 - Detected person's picture, person's age group
-- Tracked person's picture(with tracking path), tracked person's latitude & longitude
+- Tracked person's picture(with tracked path), tracked person's latitude & longitude
 - Person's three most probable features
 
 ***
