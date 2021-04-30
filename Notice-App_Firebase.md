@@ -9,6 +9,13 @@ Make new project in [Firebase Console](https://console.firebase.google.com/).
 <img src="https://user-images.githubusercontent.com/64126706/116666400-e03aa500-a9d5-11eb-807c-13cc6da22777.png" width="300">
 
 ### Step 2. Register App with Firebase
+1. Click the **Android** icon or **Add app** to launch the setup workflow
+
+<img src="https://user-images.githubusercontent.com/64126706/116669328-686e7980-a9d9-11eb-97fd-c8d54c689186.png" width="300">
+
+2. Enter **android package name**
+
+3. Enter **app nickname** and d**ebug signing certificate SHA-1**
 
 ### Step 3. Add a Firebase configuration File
 1. Download **google-services.json** file
