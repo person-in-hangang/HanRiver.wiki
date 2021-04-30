@@ -9,7 +9,7 @@
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Detection-Camera-Start-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Detection-Camera-API-Documentation)
 > * [YOLOv3](https://github.com/person-in-hangang/HanRiver/wiki/YOLOv3)
-> * [Firebase](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App_Firebase)
+> * [Firebase](https://github.com/person-in-hangang/HanRiver/wiki/Firebase)
 ### Tracking Camera
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Tracking-Camera-Start-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Tracking-Camera-Api-Documentation)
@@ -19,6 +19,6 @@
 ### Notice App
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App-Start-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App-Api-Documentation)
-> * [Firebase](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App_Firebase)
+> * [Firebase](https://github.com/person-in-hangang/HanRiver/wiki/Firebase)
 > * [Google Map](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App_Google-Map)
 > * [Network](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App_Network)
