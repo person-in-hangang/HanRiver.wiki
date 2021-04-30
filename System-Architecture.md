@@ -15,13 +15,16 @@ _Server receives information & sends it to 119 App_
 - tracked person's picture(tracked path), tracked person's latitude & longitude
 
 ### `Processing` 
-- Joint-based height measurement, then guessing age group
-- 
+- Joint-based height measurement
+- By using height, guess human's age group
+- Find extracted human's 26 features, then select the three most probable features
+  ex) age less than, carrying a backpack..
 
 ### `Send` 
 > to 119 App 
 - Detected person's picture, person's age group
-- tracked person's picture(tracked path), tracked person's latitude & longitude
+- Tracked person's picture(with tracking path), tracked person's latitude & longitude
+- Person's three most probable features
 
 ***
 
