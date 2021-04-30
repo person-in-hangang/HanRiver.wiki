@@ -6,7 +6,7 @@
 
 ## **Guide & API**
 ### Detection Camera
-1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Starting-Guide)
+1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Detection-Camera-Start-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/API-Documentation)
 ### Tracking Camera
 1. [Starting Guide]()
