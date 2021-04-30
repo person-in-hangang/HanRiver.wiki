@@ -1,5 +1,6 @@
 # Android Object Detection - OpenCV and YOLO
          Real time object detection Android application using OpenCV 4.1 and YOLO.
+<img src="https://user-images.githubusercontent.com/63892932/116668171-04978100-a9d8-11eb-93ba-583c5feb5cfe.png" width="300">
 
          Author: Matteo Medioli
 
