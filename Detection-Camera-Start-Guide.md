@@ -1,3 +1,8 @@
+# Android Object Detection - OpenCV and YOLO
+# Socket programming & Google's FireBase 
+
+
+
 ## 1. Import OpenCV 4.1 Module in AndroidStudio 3.4.1
 
 ~~~ 
@@ -121,8 +126,7 @@ When the Firebase is set, the location of the bridge where the current camera is
 
 
 ***
-## Run App
-
+## 6. How to detect a fall properly
 ~~~
 1. Run smartphone application.
 ~~~
