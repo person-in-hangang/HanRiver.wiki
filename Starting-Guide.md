@@ -1,3 +1,9 @@
+# Android Object Detection - OpenCV and YOLO
+# Socket programming
+# Google's FireBase 
+
+
+
 ## 1. Import OpenCV 4.1 Module in AndroidStudio 3.4.1
 
 ~~~ 
