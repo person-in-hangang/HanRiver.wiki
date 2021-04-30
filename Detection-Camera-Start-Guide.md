@@ -1,3 +1,4 @@
+***
 # Android Object Detection - OpenCV and YOLO
 ~~~
 Real time object detection Android application using OpenCV 4.1 and YOLO.
@@ -89,6 +90,7 @@ in List<Mat> results are stored all coordinates of optimal bounding boxes
 followed by all class probabilities). 
 classId is the corresponding index for label of detection in COCO Dataset list className.
 ~~~
+***
 # Socket programming & Google's FireBase 
 
 <img src="https://user-images.githubusercontent.com/63892932/116668906-e8481400-a9d8-11eb-9c60-3ae4ad1c80c8.png" width="300">
