@@ -9,7 +9,7 @@ Real time object detection Android application using OpenCV 4.1 and YOLO.
 Author: Matteo Medioli
 
 YOLO: https://pjreddie.com/darknet/yolo/
-# Socket programming & Google's FireBase 
+
 
 
 
@@ -89,9 +89,9 @@ in List<Mat> results are stored all coordinates of optimal bounding boxes
 followed by all class probabilities). 
 classId is the corresponding index for label of detection in COCO Dataset list className.
 ~~~
-
+# Socket programming & Google's FireBase 
 ***
-## 4. Connect with Server - Socket Settings
+## 1. Connect with Server - Socket Settings
 
 This is a connection operation for socket communication with the server.
 
@@ -119,7 +119,7 @@ void connect(){
                 }
 ~~~
 ***
-## 5. Connect with Google's Firebase.
+## 2. Connect with Google's Firebase.
 
 See the Firebase API page for more details.
 
@@ -136,7 +136,7 @@ When the Firebase is set, the location of the bridge where the current camera is
 
 
 ***
-## 6. How to detect a fall properly
+## 3. How to detect a fall properly
 ~~~
 1. Run smartphone application.
 ~~~
