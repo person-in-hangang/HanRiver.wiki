@@ -10,7 +10,7 @@
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Detection-Camera-API-Documentation)
 ### Tracking Camera
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Tracking-Camera-Start-Guide)
-2. [API Documentation]()
+2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Tracking-Camera-Api-Documentation)
 ### Server
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Server-Start-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Server-Api-Documentation)
