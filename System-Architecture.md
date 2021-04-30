@@ -14,9 +14,13 @@ _Server receives information & sends it to 119 App_
 > from Tracking
 - tracked person's picture(tracked path), tracked person's latitude & longitude
 
+### `Processing` 
+- Joint-based height measurement, then guessing age group
+- 
+
 ### `Send` 
 > to 119 App 
-- Detected person's picture, person's height
+- Detected person's picture, person's age group
 - tracked person's picture(tracked path), tracked person's latitude & longitude
 
 ***
