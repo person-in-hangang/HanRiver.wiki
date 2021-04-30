@@ -117,15 +117,8 @@ See the Firebase API page for more details.
 ~~~
 When the Firebase is set, the location of the bridge where the current camera is installed is transmitted to the database whenever a projection is detected.
 ~~~
-1. This [website](https://developer.android.com/studio/install) is guide to install Android Studio.
 
-2. We used Galaxy Tab S4(Detection).
 
-***
-## Run App
-1. This [website](https://developer.android.com/studio/install) is guide to install Android Studio.
-
-2. We used Galaxy Tab S4(Detection).
 
 ***
 ## Run App
@@ -147,3 +140,8 @@ When the Firebase is set, the location of the bridge where the current camera is
 ~~~
 5. Then, the app sends a picture and bounding box information of falling moment to the connected server.
 ~~~
+
+
+1. This [website](https://developer.android.com/studio/install) is guide to install Android Studio.
+
+2. We used Galaxy Tab S4(Detection).
