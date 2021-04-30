@@ -90,6 +90,8 @@ followed by all class probabilities).
 classId is the corresponding index for label of detection in COCO Dataset list className.
 ~~~
 # Socket programming & Google's FireBase 
+
+<img src="https://user-images.githubusercontent.com/63892932/116668906-e8481400-a9d8-11eb-9c60-3ae4ad1c80c8.png" width="300">
 ***
 ## 1. Connect with Server - Socket Settings
 
