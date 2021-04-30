@@ -5,7 +5,7 @@
 ***
 ![](https://user-images.githubusercontent.com/32676310/114367044-016a5b80-9bb7-11eb-8e9e-6e83fb0167ab.JPG)
 
-**_Server receives information & processes information & sends it to 119 App_**
+**_Server receives information & processes data & sends it to 119 App_**
 
 ### `Receive`
 > from Detection
