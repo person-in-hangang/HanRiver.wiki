@@ -75,12 +75,3 @@ dependencies {
 
 
 This explanation is [referenced](https://firebase.google.com/docs/android/setup?hl=ko).
-
-***
-## Firebase in Notice
-
-**<FirebasePost.java>**
-```
-@IgnoreExtraProperties
-```
-
