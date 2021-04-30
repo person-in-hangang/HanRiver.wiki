@@ -121,8 +121,7 @@ When the Firebase is set, the location of the bridge where the current camera is
 
 
 ***
-## Run App
-
+## 6. How to detect a fall properly
 ~~~
 1. Run smartphone application.
 ~~~
