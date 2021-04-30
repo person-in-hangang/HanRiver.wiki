@@ -1,6 +1,5 @@
 # Android Object Detection - OpenCV and YOLO
-# Socket programming
-# Google's FireBase 
+# Socket programming & Google's FireBase 
 
 
 
