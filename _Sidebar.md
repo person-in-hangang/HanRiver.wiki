@@ -16,4 +16,4 @@
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/API-Documentation)
 ### Notice App
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App-Start-Guide)
-2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/API-Documentation)
+2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App-Api-Documentation)
