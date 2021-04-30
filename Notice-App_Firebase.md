@@ -79,5 +79,8 @@ This explanation is [referenced](https://firebase.google.com/docs/android/setup?
 ***
 ## Firebase in Notice
 
-<.java>
+**<FirebasePost.java>**
+```
+@IgnoreExtraProperties
+```
 
