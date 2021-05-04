@@ -1,5 +1,5 @@
-### Firebase
-Firebase is sdajkflsadkjflas
+## Firebase
+Firebase is a mobile application development platform owned by Google. It stores data in JSON form in a fast and easy NoSQL cloud database and synchronizes it to the client in real time. It also supports Real Timestream Protocol (RTSP) databases, unlike other databases. And Firebase provides a server administrator page, or console, to increase convenience at the app server management level.
 
 ## Add Firebase to Android project
 
