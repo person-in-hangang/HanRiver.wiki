@@ -3,6 +3,7 @@
 2. [Introduction](https://github.com/person-in-hangang/HanRiver/wiki/Introduction)
 3. [System Architecture](https://github.com/person-in-hangang/HanRiver/wiki/System-Architecture)
 4. [System Function](https://github.com/person-in-hangang/HanRiver/wiki/System-Function)
+5. [Marketing](https://github.com/person-in-hangang/HanRiver/wiki/Marketing)
 
 ## **Guide & API**
 ### Detection Camera
