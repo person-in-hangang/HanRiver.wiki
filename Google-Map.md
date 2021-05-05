@@ -13,8 +13,7 @@ After login, go to Console. And create new project.
 Enter the user authentication information and get an API key.
 
 <img src="https://user-images.githubusercontent.com/64126706/117139644-73654780-ade7-11eb-92e6-1e6fef085132.png" width="750">
-<img src="https://user-images.githubusercontent.com/64126706/117139976-c9d28600-ade7-11eb-8c07-4b2bf04419d3.png" width="400">
-<img src="https://user-images.githubusercontent.com/64126706/117141401-73fedd80-ade9-11eb-81d3-dc541586e0e8.png" width="80">
+<img src="https://user-images.githubusercontent.com/64126706/117145710-6435c800-adee-11eb-96cd-aaea0842dc6a.png" width="400">
 
 Then check Android in application restrictions. And enter package name and digital fingerprints in usage limits of Android app.
 
