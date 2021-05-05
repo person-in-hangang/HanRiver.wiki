@@ -61,7 +61,7 @@ android {
 ```
 
 ### Step 4. Add Firebase SDKs to app
-1. Declare the **dependencies **for the Firebase products in app (**build.gradle(App)**)
+1. Declare the **dependencies**for the Firebase products in app (**build.gradle(App)**)
 ```
 dependencies {
     ...
