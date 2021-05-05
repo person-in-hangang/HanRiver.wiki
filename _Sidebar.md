@@ -20,5 +20,5 @@
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App-Start-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App-Api-Documentation)
 > * [Firebase](https://github.com/person-in-hangang/HanRiver/wiki/Firebase)
-> * [Google Map](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App_Google-Map)
-> * [Network](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App_Network)
+> * [Google Map](https://github.com/person-in-hangang/HanRiver/wiki/Google-Map)
+> * [Network](https://github.com/person-in-hangang/HanRiver/wiki/Socket-Programming)
