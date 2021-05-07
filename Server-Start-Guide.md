@@ -22,7 +22,7 @@ Server consists of official [PyTorch](https://pytorch.org/) implementation of **
 
 2. Download project
 
-3. Download pre-trained RootNet in [here](https://drive.google.com/drive/folders/1nQfOIgc7_AG5xPAO-vtG_L0WxdOelxet), and pre-trained PoseNet in [here](https://drive.google.com/drive/folders/1SKzmLk21mo3o24q_eB-4z7t1Sa9ozJ80)
+3. Download pre-trained RootNet in [here](https://drive.google.com/drive/folders/1nQfOIgc7_AG5xPAO-vtG_L0WxdOelxet), and pre-trained PoseNet in [here](https://drive.google.com/drive/folders/1SKzmLk21mo3o24q_eB-4z7t1Sa9ozJ80), then move them to **demo folder**
 
 4. Go to **mysocket.py** in demo folder
 
