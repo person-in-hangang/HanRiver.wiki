@@ -12,21 +12,21 @@ Receive Picture just before a person fell off a bridge.
 
 **connect2()**
 
-Receive information of fallen person
+Receive information of fallen person.
 
 * parameter : none
 * return : none
 
 **connect3()**
 
-Receive Prediction of drown point
+Receive Prediction of drown point.
 
 * parameter : none
 * return : none
 
 **connect4()**
 
-Receive trajectory picture
+Receive trajectory picture.
 
 * parameter : none
 * return : none
