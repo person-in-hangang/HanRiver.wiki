@@ -24,11 +24,11 @@ If structured data is data tailored to a specific structure with matrices, such 
 
 Our technology is
 
-**1. Characteristics of a recognized person**
+> **1. Characteristics of a recognized person**
 
-**2. Picture of a recognized person**
+> **2. Picture of a recognized person**
 
-**3. Approximate height information of the recognized person**
+> **3. Approximate height information of the recognized person**
 
 It provides more detailed information.
 
