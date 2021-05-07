@@ -52,6 +52,6 @@ It provides more detailed information.
 **> Autonomous car**
 
 <img src="https://user-images.githubusercontent.com/63892932/117417797-ad545c00-af55-11eb-9933-57259924fd28.png" width="300">
-<img src="https://user-images.githubusercontent.com/63892932/117417573-74b48280-af55-11eb-8498-68b119a752ee.png" width="200">
+<img src="https://user-images.githubusercontent.com/63892932/117417573-74b48280-af55-11eb-8498-68b119a752ee.png" width="250">
 
 **> Looking for lost children**
