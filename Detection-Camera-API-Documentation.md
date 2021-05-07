@@ -27,4 +27,34 @@
 
 # Networking
 
-<img src="https://user-images.githubusercontent.com/63892932/117409348-0f0fc880-af4c-11eb-96c1-77c48d09ece8.png" width="500">
+<img src="https://user-images.githubusercontent.com/63892932/117409348-0f0fc880-af4c-11eb-96c1-77c48d09ece8.png" width="800">
+
+
+##  void connect()
+**Send bounding box and image to server**
+* Parameter : None
+* Return : None
+
+~~~
+Thread checkUpdate = new Thread() {
+            public void run() {
+                // 서버 접속
+                String newip = "210.102.181.248";
+                int port = 7002;
+                try {
+                    socket = new Socket(newip, port);
+                } catch (IOException e1) {
+                    e1.printStackTrace();
+                }
+~~~
+~~~
+while(true) {
+                    try {
+                        dos.writeUTF(":1:"+"@" +left +"@"+width+"@"+top+"@"+height+"@");
+                        dos.flush();
+                        dos.write(total, 0, total.length);
+                        dos.flush();
+                        socket.close();
+                        break;
+                    }
+~~~
