@@ -1,7 +1,22 @@
 
-# market analysis
+# Market analysis
 
-# target customer
+### What is Intelligent CCTV?
+
+* It refers to a system that **automatically recognizes** specific situations based on the images collected by CCTV.
+* An intelligent software program **detects a specific object or behavior** in the image captured through CCTV, **automatically identifies** it, and **informs the user**
+
+### Why use an intelligent CCTV?
+
+* **Differently from** the existing simple CCTV, there is **no need for a person to monitor** the video of the CCTV 24 hours a day
+* it can be operated with **minimal management** by installing intelligent CCTV in places where monitoring is required.
+
+### Domestic market trend
+
+* The industry estimates that the domestic artificial intelligence CCTV and video analysis system market is **around 100 billion won**.
+* Among them, **50%** of the market size of **public institutions such as local governments**, **25%** of **private companies**' face recognition, fire monitoring, and store management, and the size of C-ITS accounted for the rest.
+
+# Target customer
 
 # SWOT
 
