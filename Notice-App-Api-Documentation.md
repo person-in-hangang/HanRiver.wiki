@@ -1,5 +1,5 @@
 # Notice
-## Server
+# Server
 ### RealtimeFragment.java
 <img src="https://user-images.githubusercontent.com/64126706/117408139-7298f680-af4a-11eb-94e8-8e73400998d8.png" width="800">
 
@@ -38,7 +38,7 @@ If the info of camera 1, this function shows picture of person on the bridge and
 * parameter : camera number (camera 1 - on the bridge / camera 2 - under the bridge)
 * return : none
 
-## Google Map
+# Google Map
 ### MapsActivity.java
 <img src = "https://user-images.githubusercontent.com/64126706/117403835-c9e79880-af43-11eb-8f95-c82c9acb5588.png" width="500">
 
