@@ -19,3 +19,8 @@ This is a connection operation for socket communication with the clients - **119
 **3.** **_To 119 App_** : information of calculated three most probable features by PSR 
 
 
+***
+
+## Step 1. Define a server socket with your port number 
+
+
