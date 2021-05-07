@@ -8,7 +8,7 @@
 
 
 ## public Mat onCameraFrame(CvCameraViewFrame inputFrame)
-** * Real-time Sensing & Frame Flow Creation Part**
+**Real-time Sensing & Frame Flow Creation Part**
  * Parameter : camera input Frame 
  * Return : frame 
 
