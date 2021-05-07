@@ -1,7 +1,7 @@
 # Notice
 ## Server
 ### RealtimeFragment.java
-<img src="https://user-images.githubusercontent.com/64126706/117408139-7298f680-af4a-11eb-94e8-8e73400998d8.png" width="500">
+<img src="https://user-images.githubusercontent.com/64126706/117408139-7298f680-af4a-11eb-94e8-8e73400998d8.png" width="800">
 
 **connect()**
 
@@ -40,7 +40,7 @@ If the info of camera 1, this function shows picture of person on the bridge and
 
 ## Google Map
 ### MapsActivity.java
-<img src = "https://user-images.githubusercontent.com/64126706/117403835-c9e79880-af43-11eb-8f95-c82c9acb5588.png" width="230">
+<img src = "https://user-images.githubusercontent.com/64126706/117403835-c9e79880-af43-11eb-8f95-c82c9acb5588.png" width="500">
 
 **onMapReady(GoogleMap googleMap)**
 
@@ -52,8 +52,8 @@ Put location on the map according to the latitude, longitude informations MainAc
 # Graph
 ## Firebase
 ### ReportFragment.java
-<img src="https://user-images.githubusercontent.com/64126706/117403138-aa03a500-af42-11eb-83bb-c12997b28499.png" width="200">
-<img src="https://user-images.githubusercontent.com/64126706/117403198-c30c5600-af42-11eb-9655-c16a4f8d8ea2.png" width="200">
+<img src="https://user-images.githubusercontent.com/64126706/117403138-aa03a500-af42-11eb-83bb-c12997b28499.png" width="500">
+<img src="https://user-images.githubusercontent.com/64126706/117403198-c30c5600-af42-11eb-9655-c16a4f8d8ea2.png" width="500">
 
 **onDataChange(DataSnapshot dataSnapshot)**
 
