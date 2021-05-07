@@ -21,6 +21,11 @@ This is a connection operation for socket communication with the clients - **119
 
 ***
 
-## Step 1. Define a server socket with your port number 
+### Step 1. Define a server socket with your port number 
 
+`server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)`
+
+`server_socket.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)`
+
+`server_socket.bind((host, port))`
 
