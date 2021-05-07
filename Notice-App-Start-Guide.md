@@ -1,7 +1,7 @@
 ## Start Guide
 
 ~~~ 
-1. Install [Android Studio](https://developer.android.com/studio/install) on your computer.
+1. Install Android Studio on your computer.
 ~~~ 
 ~~~
 2. Prepare a Android device to run application.
@@ -12,6 +12,8 @@
 ~~~ 
 4. Run a application.
 ~~~
+You can intall Android Studio in this [site](https://developer.android.com/studio/install).
+
 We used Galaxy Note 10+.
 
 ***
