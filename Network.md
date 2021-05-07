@@ -11,7 +11,7 @@ Through this connection, Notice app can receive photo of person on the bridge, p
 ~~~
 
 ### Step 2. Enter the IP address and PORT number of the server.
-In RealtimeFragment.java
+**In RealtimeFragment.java**
 
 line 70
 ```
