@@ -61,14 +61,29 @@ It provides more detailed information.
 
 <img src="https://user-images.githubusercontent.com/63892932/117417021-e8a25b00-af54-11eb-8a81-be03687e0027.png" width="500">
 
+Applying our system to crime scenes is expected to make it easier to arrest criminals by collecting various information of criminals and transmitting information to servers in real time.
+
+### > Prevention of unauthorized dumping
+
+<img src="https://user-images.githubusercontent.com/63892932/117419494-a0d10300-af57-11eb-9f56-3ba9feea9e53.png" width="500">
 
 
+Currently, illegal dumping of waste lacks time and manpower for local governments to scrutinize CCTV, and there are considerable data that are discarded without seeing CCTV footage. Applying our system to prevent fly tipping is expected to provide clearer information by analyzing the description more accurately and recording the time recognized by the camera.
 
 ### > Autonomous car
 
 <img src="https://user-images.githubusercontent.com/63892932/117417797-ad545c00-af55-11eb-9933-57259924fd28.png" width="300">
 <img src="https://user-images.githubusercontent.com/63892932/117417573-74b48280-af55-11eb-8498-68b119a752ee.png" width="250">
 
+
+By applying our system to cameras in self-driving cars, we can more accurately recognize human characteristics and more clearly recognize pedestrian behavioral characteristics.
+For example, you can get height information for pedestrians, or you can also get information about people who are physically ill, so that you can adjust the speed properly or go back on the road.
+
+
 ### > Looking for lost children
 
 <img src="https://user-images.githubusercontent.com/63892932/117418111-03c19a80-af56-11eb-92af-a1056ac596b0.png" width="300">
+
+
+Applying our system to the missing child campaign, we expect to make some contributions. Our system is expected to help by analyzing Mia's description more accurately, recording the time recognized by the camera, and transmitting information in real time.
+
