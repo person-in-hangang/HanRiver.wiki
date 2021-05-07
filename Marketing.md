@@ -14,5 +14,10 @@ Over the past decade or so, as IT technology has rapidly permeated each area of 
 
 If structured data is data tailored to a specific structure with matrices, such as Excel, unstructured data refers to complex, large-capacity, unstructured data such as images, videos, and conversations from SNS. Market research institutes believe that about 80 to 90 percent of the rapidly growing data in companies is unstructured.
 
+
 **In particular, as the amount of video data collected from smartphones, CCTV, black boxes, and high-definition cameras is rapidly increasing,**
 **requirements are increasing to extract meaningful information, visually analyze and utilize contents by recognizing people or objects based on unstructured video big data.**
+
+
+
+## 2. The singularity of our project
