@@ -18,6 +18,8 @@
 ### Server
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Server-Start-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Server-Api-Documentation)
+> * [Network](https://github.com/person-in-hangang/HanRiver/wiki/Network)
+
 ### Notice App
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App-Start-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App-Api-Documentation)
