@@ -22,6 +22,11 @@
 * **Starting from this**, it will be built in factories and companies, and it is predicted that the growth will continue.
 
 # Target customer
+|Target client|Criminal cases|Expectation effectiveness|
+|:--:|:--:|:--:|
+|(local)Government|||
+|Building & Store owner|||
+|Individual|||
 
 # SWOT
 
