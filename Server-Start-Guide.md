@@ -1,4 +1,4 @@
-## **Introduction**
+## Introduction
 
 Server consists of official [PyTorch](https://pytorch.org/) implementation of **1)** [Camera Distance-aware Top-down Approach for 3D Multi-person Pose Estimation from a Single RGB Image (ICCV 2019)](https://arxiv.org/abs/1907.11346) and **2)** [Pedestrain Attribute Recognition](https://github.com/valencebond/Strong_Baseline_of_Pedestrian_Attribute_Recognition13). 
 
@@ -35,3 +35,4 @@ Server consists of official [PyTorch](https://pytorch.org/) implementation of **
 8. You can see **images** received from connected Detection camera and Tracking camera
 
 9. Then Server will send **calculated information** to connected 119 App
+
