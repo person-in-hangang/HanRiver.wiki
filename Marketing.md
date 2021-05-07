@@ -23,6 +23,8 @@ If structured data is data tailored to a specific structure with matrices, such 
 ## 2. The singularity of our project
 <img src="https://user-images.githubusercontent.com/64126706/115989981-ead2f400-a5fb-11eb-8d7d-0ff7ab26b170.png" width="250">
 <img src="https://user-images.githubusercontent.com/63892932/117415688-8e54ca80-af53-11eb-957f-680a7e187a5e.png" width="350">
+
+
 Our technology is
 
 > **1. Characteristics of a recognized person**
