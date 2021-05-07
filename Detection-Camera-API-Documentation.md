@@ -8,5 +8,12 @@
 
 
 ## public Mat onCameraFrame(CvCameraViewFrame inputFrame)
+** * Real-time Sensing & Frame Flow Creation Part**
  * Parameter : camera input Frame 
  * Return : frame 
+
+
+## private List<String> readLabels(String file, Context context)
+* Parameter : labels.txt file
+* Return : labels (array)
+
