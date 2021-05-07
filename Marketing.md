@@ -35,4 +35,4 @@ Our technology is
 
 It provides more detailed information.
 
-This allows for expansion to be applied to a number of cases.
+**This allows for expansion to be applied to a number of cases.**
