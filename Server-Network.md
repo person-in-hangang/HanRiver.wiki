@@ -29,3 +29,6 @@ This is a connection operation for socket communication with the clients - **119
 
 `server_socket.bind((host, port))`
 
+### Step 2. Enables to receive client connection requests.
+
+`server_socket.listen()`
