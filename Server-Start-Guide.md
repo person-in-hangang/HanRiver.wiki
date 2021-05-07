@@ -19,7 +19,7 @@ Server consists of official [PyTorch](https://pytorch.org/) implementation of **
 ## Start Guide
 
 ```
-1. Install Python on your computer
+1. Install Python and Python development environment (ex. PyCharm) on your computer
 ```
 
 ```
