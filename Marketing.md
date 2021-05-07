@@ -1,8 +1,8 @@
-## Marketing
-### market analysis
 
-### target customer
+# market analysis
 
-### SWOT
+# target customer
 
-### Marketing Plan
+# SWOT
+
+# Marketing Plan
