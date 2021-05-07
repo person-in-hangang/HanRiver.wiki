@@ -1,5 +1,21 @@
 ## Connect with Client - Socket setting
 
-This is a connection operation for socket communication with the clients (119 App, Detection camera, Tracking camera).
+This is a connection operation for socket communication with the clients - **119 App**, **Detection camera**, **Tracking camera**.
+
 Through this connection, 
-Server can receive photo of person on the bridge, person information, trajectory and location information.
+
+`Server receive`
+
+**1.** **_From Detection camera_** : photo of person on the bridge who is measured to have fallen, bounding box of person
+
+**2.** **_From Tracking camera_** : photo of person's trajectory falling into the water, location information
+
+`Server send`
+
+**1.** **_To 119 App_** : photo of person on the bridge who is measured to have fallen, calculated person's height
+
+**2.** **_To 119 App_** : photo of person's trajectory falling into the water, location information
+
+**3.** **_To 119 App_** : information of calculated three most probable features by PSR 
+
+
