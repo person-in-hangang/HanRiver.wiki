@@ -36,3 +36,5 @@ This is a connection operation for socket communication with the clients - **119
 ### Step 3. All information exchanged is processed by each thread client.
 
 Creates a passage for each data exchange with 119 App, Detection camera, Tracking camera each other.
+
+![](https://user-images.githubusercontent.com/32676310/117410511-7a0dcf00-af4d-11eb-8cd5-83bc6e31f093.JPG)
