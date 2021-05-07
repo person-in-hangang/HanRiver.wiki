@@ -21,3 +21,12 @@ If structured data is data tailored to a specific structure with matrices, such 
 
 
 ## 2. The singularity of our project
+
+Our technology is
+1. Characteristics of a recognized person
+2. Picture of a recognized person
+3. Approximate height information of the recognized person
+
+It provides more detailed information.
+
+This allows for expansion to be applied to a number of cases.
