@@ -34,3 +34,5 @@ This is a connection operation for socket communication with the clients - **119
 `server_socket.listen()`
 
 ### Step 3. All information exchanged is processed by each thread client.
+
+Creates a passage for each data exchange with 119 App, Detection camera, Tracking camera each other.
