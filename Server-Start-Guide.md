@@ -20,9 +20,16 @@ Server consists of official [PyTorch](https://pytorch.org/) implementation of **
 
 1. Install [Python](https://www.python.org/) and Python development tool (ex. [PyCharm](https://www.jetbrains.com/ko-kr/pycharm/download/#section=windows)) on your computer
 
-
-
 2. Download project
 
-
 3. Download pre-trained RootNet in [here](https://drive.google.com/drive/folders/1nQfOIgc7_AG5xPAO-vtG_L0WxdOelxet), and pre-trained PoseNet in [here](https://drive.google.com/drive/folders/1SKzmLk21mo3o24q_eB-4z7t1Sa9ozJ80)
+
+4. Go to mysocket.py in demo folder
+
+5. Set your port number and path to save and load images
+
+6. Run mysocket.py
+
+7. Connect Detection camera and Tracking camera and operate them
+
+8. You can see images received from connected Detection camera and Tracking camera
