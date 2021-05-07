@@ -29,6 +29,8 @@
 |Individual|||
 
 # SWOT
+<img src="https://user-images.githubusercontent.com/32676310/117425998-5acb6d80-af5e-11eb-909a-4047eeb1adfd.JPG" width = "900">
+
 
 # Marketing Plan
 
