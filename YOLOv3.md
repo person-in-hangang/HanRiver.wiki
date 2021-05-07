@@ -25,3 +25,10 @@ Our model has several advantages over classifier-based systems. It looks at the 
 - The left side of the figure above is a typical SSD-like structure, with feature maps from the front of feature extract lacking expression.
 - To compensate for this, expand the size of the feature map back to deconvolution, as shown on the right, to pull out the high-level feature.
 - Used by concatting feature maps on the left and right (such as importing location information from the left) to improve expression
+
+## How to load in Android
+
+Load convolutional net from *.cfg and *.weights files and read labels name (COCO Dataset) 
+in assets folder when calls onCameraViewStarted() using Dnn.readNetFromDarknet(String path_cfg, String path_weights).
+NOTE: this repo doesn't contain weights file. You have to download it from YOLO site.
+
