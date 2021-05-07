@@ -17,7 +17,6 @@ If structured data is data tailored to a specific structure with matrices, such 
 Today, a variety of unstructured data are generated within companies. Business members create and store various data such as documents, images, and videos from work PCs, smartphones, tablets, etc. Various data are also accumulated through services provided by companies to consumers. These data are often shared through storage devices such as NAS for ease of business. In addition, if a company has established an Internet of Things (IoT) environment, structured and unstructured data generated in the company will simply grow exponentially.
 
 
-In particular,
-** as the amount of video data collected from smartphones, CCTV, black boxes, and high-definition cameras is rapidly increasing,**
+** In particular, as the amount of video data collected from smartphones, CCTV, black boxes, and high-definition cameras is rapidly increasing,**
 
 requirements are increasing to extract meaningful information, visually analyze and utilize contents by recognizing people or objects based on unstructured video big data.
