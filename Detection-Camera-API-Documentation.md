@@ -18,3 +18,8 @@
 * Parameter : labels.txt file
 * Return : labels (array)
 
+## boolean detect(float x,float y)
+**Detects crossing the line**
+* Parameter : Bounding box center coordinate
+* Return : boolean variable
+
