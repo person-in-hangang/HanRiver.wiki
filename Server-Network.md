@@ -32,3 +32,5 @@ This is a connection operation for socket communication with the clients - **119
 ### Step 2. Enables to receive client connection requests.
 
 `server_socket.listen()`
+
+### Step 3. All information exchanged is processed by each thread client.
