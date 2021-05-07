@@ -2,7 +2,7 @@
 
 This is a connection operation for socket communication with the clients - **119 App**, **Detection camera**, **Tracking camera**.
 
-Through this connection, 
+***
 
 `Server receive`
 
