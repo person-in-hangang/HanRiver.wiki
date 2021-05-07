@@ -1,4 +1,6 @@
 ## Motivation
+<img src="https://user-images.githubusercontent.com/64126706/117411690-d1f90580-af4e-11eb-80ea-8603e74f322f.png" width="500">
+
 Currently, Han River is also equipped with alarms to detect people who jump into the river. However, the alarm often detects objects that are not human and causes malfunction. And the alarm only recognizes people hanging around the bridge for a long time and alerts. Therefore, the controller should judge whether a person actually falls. We also don't know when people have fallen.
 Since the alarm does not even know the situation under the bridge, it is also unknown where a person fell.
 
