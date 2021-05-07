@@ -32,3 +32,12 @@ Load convolutional net from *.cfg and *.weights files and read labels name (COCO
 in assets folder when calls onCameraViewStarted() using Dnn.readNetFromDarknet(String path_cfg, String path_weights).
 NOTE: this repo doesn't contain weights file. You have to download it from YOLO site.
 
+~~~
+    @Override
+    public void onCameraViewStarted(int width, int height) {
+
+        String modelConfiguration = getAssetsFile("yolov3-tiny.cfg", this);
+        String modelWeights = getAssetsFile("yolov3-tiny.weights", this); 
+        net = Dnn.readNetFromDarknet(modelConfiguration, modelWeights); 
+    }
+~~~
