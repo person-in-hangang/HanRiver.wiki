@@ -18,5 +18,6 @@ Today, a variety of unstructured data are generated within companies. Business m
 
 
 In particular,
- **as the amount of video data collected from smartphones, CCTV, black boxes, and high-definition cameras is rapidly increasing, **
+** as the amount of video data collected from smartphones, CCTV, black boxes, and high-definition cameras is rapidly increasing,**
+
 requirements are increasing to extract meaningful information, visually analyze and utilize contents by recognizing people or objects based on unstructured video big data.
