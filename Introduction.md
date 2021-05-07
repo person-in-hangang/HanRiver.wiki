@@ -13,6 +13,8 @@ This project
 
 
 ## Introduction
+<img src="https://user-images.githubusercontent.com/64126706/117411512-98c09580-af4e-11eb-9b7b-a1e636c3a05c.png" width="580">
+
 The fall detection & drown prediction project was designed to help detect people falling from the Han River bridge quickly and rescue people from the water. So, when making and experimenting with the project, the location of the experiment was assumed to be the Han River Bridge. In the project, two Android devices were used to serve as cameras and an Android device to launch the application. The cameras supposed that each installed above and below the Han River bridge. And the application will be provided to 119 rescue teams. Cameras and applications are connected to one server.
 
 The camera on the bridge (Camera 1) captures the situation on the bridge. Camera 1 has a blue line that marks the bridge railing. In this project, the line is drawn from the top right to the bottom left. The left side of the line is assumed to be a bridge and the right side is assumed to be the Han River. This line distinguishes whether a person has fallen or not. If a person crosses the baseline and is detected on the right after a person is detected on the bridge, it is recognized that a person fell off the bridge at this time. When a person falls, Camera 1 sends a picture to the server immediately. The server measures the height and find characteristics by extracting people from the photo received from Camera 1. After measuring the height, server determines whether the person who fell is an adult or a child. Also, it chooses the 3 most prominent characteristics among the various characteristics. The server then sends the application the time of the fallen and the predicted fallen person information.
