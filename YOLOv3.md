@@ -34,6 +34,7 @@ NOTE: this repo doesn't contain weights file. You have to download it from YOLO 
 
 
 **In Android **
+
 ~~~
     @Override
     public void onCameraViewStarted(int width, int height) {
