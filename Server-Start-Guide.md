@@ -23,7 +23,7 @@ Server consists of official [PyTorch](https://pytorch.org/) implementation of **
 ```
 
 ```
-2. Go to demo folder
+2. Download project
 ```
 
 ```
