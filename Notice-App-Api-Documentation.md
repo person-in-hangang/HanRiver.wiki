@@ -52,8 +52,8 @@ If the info of camera 1, this function shows picture of person on the bridge and
 # Graph
 ## Firebase
 ### ReportFragment.java
-<img src="https://user-images.githubusercontent.com/64126706/117403138-aa03a500-af42-11eb-83bb-c12997b28499.png" width="500">
-<img src="https://user-images.githubusercontent.com/64126706/117403198-c30c5600-af42-11eb-9655-c16a4f8d8ea2.png" width="500">
+<img src="https://user-images.githubusercontent.com/64126706/117403138-aa03a500-af42-11eb-83bb-c12997b28499.png" width="300">
+<img src="https://user-images.githubusercontent.com/64126706/117403198-c30c5600-af42-11eb-9655-c16a4f8d8ea2.png" width="300">
 
 ## onDataChange(DataSnapshot dataSnapshot)
 
