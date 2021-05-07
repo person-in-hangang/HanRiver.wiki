@@ -16,3 +16,11 @@ Prior detection systems repurpose classifiers or localizers to perform detection
 We use a totally different approach. We apply a single neural network to the full image. This network divides the image into regions and predicts bounding boxes and probabilities for each region. These bounding boxes are weighted by the predicted probabilities.
 
 Our model has several advantages over classifier-based systems. It looks at the whole image at test time so its predictions are informed by global context in the image. It also makes predictions with a single network evaluation unlike systems like R-CNN which require thousands for a single image. This makes it extremely fast, more than 1000x faster than R-CNN and 100x faster than Fast R-CNN. See our paper for more details on the full system.
+
+
+## YOLOv3 Architecture
+<img src="https://user-images.githubusercontent.com/63892932/117405653-eb964f00-af46-11eb-8fc9-90dba3d4d173.png" width="600">
+YOLOv3 is similar in structure to the typical FPN above.
+- The left side of the figure above is a typical SSD-like structure, with feature maps from the front of feature extract lacking expression.
+- To compensate for this, expand the size of the feature map back to deconvolution, as shown on the right, to pull out the high-level feature.
+- Used by concatting feature maps on the left and right (such as importing location information from the left) to improve expression
