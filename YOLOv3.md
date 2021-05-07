@@ -19,7 +19,8 @@ Our model has several advantages over classifier-based systems. It looks at the 
 
 
 ## YOLOv3 Architecture
-<img src="https://user-images.githubusercontent.com/63892932/117405653-eb964f00-af46-11eb-8fc9-90dba3d4d173.png" width="600">
+<img src="https://user-images.githubusercontent.com/63892932/117405653-eb964f00-af46-11eb-8fc9-90dba3d4d173.png" width="800">
+
 YOLOv3 is similar in structure to the typical FPN above.
 - The left side of the figure above is a typical SSD-like structure, with feature maps from the front of feature extract lacking expression.
 - To compensate for this, expand the size of the feature map back to deconvolution, as shown on the right, to pull out the high-level feature.
