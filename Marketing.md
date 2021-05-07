@@ -38,3 +38,5 @@ It provides more detailed information.
 **This allows for expansion to be applied to a number of cases.**
 
 ## 3. Expandable Market Areas
+
+**Through this distinction, we can expand to many areas in addition to preventing suicide in the Han River.**
