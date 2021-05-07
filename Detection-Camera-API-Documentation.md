@@ -62,3 +62,9 @@ while(true) {
 # Firebase
 
 <img src="https://user-images.githubusercontent.com/63892932/117410113-f5bb4c00-af4c-11eb-86cf-b42ed3fd8f1a.png" width="900">
+
+## public void postFirebaseDatabase(boolean add)
+**Send location information of the Bridge and detection time to the database.**
+* Parameter : boolean variable
+* Return : None
+
