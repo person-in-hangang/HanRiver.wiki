@@ -21,7 +21,7 @@ If structured data is data tailored to a specific structure with matrices, such 
 
 
 ## 2. The singularity of our project
-<img src="https://user-images.githubusercontent.com/64126706/115989981-ead2f400-a5fb-11eb-8d7d-0ff7ab26b170.png" width="350">
+<img src="https://user-images.githubusercontent.com/64126706/115989981-ead2f400-a5fb-11eb-8d7d-0ff7ab26b170.png" width="300">
 
 Our technology is
 
