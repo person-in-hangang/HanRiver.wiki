@@ -36,3 +36,8 @@ Server consists of official [PyTorch](https://pytorch.org/) implementation of **
 
 9. Then Server will send **calculated information** to connected 119 App
 
+## More details
+
+This project offer **pre-trained** RootNet and PoseNet model.
+
+If you want to **newly train model**, Please refer [RootNet](https://github.com/mks0601/3DMPPE_ROOTNET_RELEASE) part and [PoseNet](https://github.com/mks0601/3DMPPE_POSENET_RELEASE) part.
