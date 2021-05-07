@@ -14,7 +14,10 @@
 ### Domestic market trend
 
 * The industry estimates that the domestic artificial intelligence CCTV and video analysis system market is **around 100 billion won**.
-* Among them, **50%** of the market size of **public institutions such as local governments**, **25%** of **private companies**' face recognition, fire monitoring, and store management, and the size of C-ITS accounted for the rest.
+* Among them, **50%** of the market size of **public institutions such as local governments**, **25%** of **private companies**' face recognition, fire monitoring, and store management, and **the size of C-ITS accounted** for **the rest**.
+* **Currently**, the artificial intelligence-based video surveillance system **market is still in its infancy** and is **mainly being progressed** in the form of **government tasks by sector**.
+* In the industry, a number of **local government-led projects** are being introduced, and the **selective control market** has been growing rapidly **since last year**, so it is expected that the local government-centered market **will begin in earnest from this year**.
+* **Starting from this**, it will be built in factories and companies, and it is predicted that the growth will continue.
 
 # Target customer
 
