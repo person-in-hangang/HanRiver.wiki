@@ -1,6 +1,8 @@
 
 # Market analysis
 
+![](https://user-images.githubusercontent.com/32676310/117421790-d2e36480-af59-11eb-95ad-67fdbcb117cc.JPG)
+
 ### What is Intelligent CCTV?
 
 * It refers to a system that **automatically recognizes** specific situations based on the images collected by CCTV.
