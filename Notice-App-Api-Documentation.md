@@ -33,7 +33,7 @@
 
 ## setFrag(int n)
 
-If the info of camera 1, this function shows picture of person on the bridge and person's information. And if the info of camera 2, it shows trajectory picture and location information.
+**If the info of camera 1, this function shows picture of person on the bridge and person's information. And if the info of camera 2, it shows trajectory picture and location information.**
 
 * parameter : camera number (camera 1 - on the bridge / camera 2 - under the bridge)
 * return : none
