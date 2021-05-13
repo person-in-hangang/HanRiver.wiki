@@ -21,12 +21,45 @@
 * In the industry, a number of **local government-led projects** are being introduced, and the **selective control market** has been growing rapidly **since last year**, so it is expected that the local government-centered market **will begin in earnest from this year**.
 * **Starting from this**, it will be built in factories and companies, and it is predicted that the growth will continue.
 
-# Target customer
-|Target client|Criminal cases|Expectation effectiveness|
-|:--:|:--:|:--:|
-|(local)Government|||
-|Building & Store owner|||
-|Individual|||
+# Target Client
+## 1. Where a CCTV is needed
+### CCTV Blind spot
+**1. Reagent Mountain Trail Murder Case**
+
+<img src="http://www.busan.com/nas/wcms/wcms_data/photos/2021/04/13/2021041319312693905_l.png" width="400">
+
+The murder of a hiking trail in the CCTV blind spot. 
+Crime on so-called mountain roads in mountain roads and remote fields is steadily increasing. 
+However, half of the nation's forest road CCTVs are concentrated in Seoul, and outside of Seoul, there is a very low number of CCTVs.
+Therefore, there are growing calls for additional CCTVs to be installed on hiking trails for the safety of citizens.
+
+**2. 2 year old face bruise and abuse without witnesses in CCTV blind spot of daycare center**
+
+<img src ="http://image.kmib.co.kr/online_image/2021/0325/611213110015671100_1.jpg" width ="400">
+
+A bruise occurred on both cheeks of the victim's child while going to the bathroom, a blind spot invisible from the video, from a daycare center.
+When the parents saw the bruises on the child's chest and asked, the child pretended to slap him on the cheek, but the nursery teacher claimed that the bruises were caused by the child's bump at the door.
+Although the court found him guilty, it could not know the exact truth because it was not seen on CCTV.
+
+### Building
+
+A celebrity had a bicycle stolen from a building.
+The criminal trespassed into the building for theft. 
+The victim said he believed it was a planned crime and released information on two bicycles stolen to arrest the criminal.
+
+### residential area
+
+<img src = "https://user-images.githubusercontent.com/64126706/117423780-0921e380-af5c-11eb-9e0a-66368241808a.png" width="430">
+
+On September 9 last year, a man who lived on the second floor of a studio apartment in Busan broke into a man's house underneath several times for about 15 days, drinking beer out of the refrigerator, creating an absurd situation.
+Strangely thought, the landlord checked the CCTV footage and reported it to the police.
+
+## 2. Target Client
+|Target client|Expectation effectiveness|
+|:--:|:--:|
+|(local) government| |
+|building or store owner| | 
+|individual| |
 
 # SWOT
 <img src="https://user-images.githubusercontent.com/32676310/117425998-5acb6d80-af5e-11eb-909a-4047eeb1adfd.JPG" width = "1000">
