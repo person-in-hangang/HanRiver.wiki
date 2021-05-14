@@ -1,5 +1,7 @@
 # Socket communication thread
 
+<img src="https://user-images.githubusercontent.com/32676310/118250344-53b5d980-b4e1-11eb-91e4-900c6b7c96b5.png" width="800">
+
 ## thread1()
 **Pathway to receive photos and bounding box from the detection camera**
 * parameter: client_socket, address
@@ -39,6 +41,8 @@
 
 # RootNet
 
+<img src="https://user-images.githubusercontent.com/32676310/118251482-9a580380-b4e2-11eb-8580-44f3279c2436.JPG" width="800">
+
 ## root_demo()
 **Function to run RootNet**
 * parameter : bounding box, image's byte array
@@ -47,6 +51,8 @@
 ***
 
 # PoseNet
+
+<img src="https://user-images.githubusercontent.com/32676310/118251600-bfe50d00-b4e2-11eb-8960-52c5ebb8a8cd.png" width="800">
 
 ## pose_demo()
 **Function to run PoseNet**
