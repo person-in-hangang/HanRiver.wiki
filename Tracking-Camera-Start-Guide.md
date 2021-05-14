@@ -1,5 +1,5 @@
 ***
-# Android Object Tracking - OpenCV and YOLO and 
+# Android Object Tracking - OpenCV and YOLO
 ~~~
 Real time object detection & tracking in Android application using OpenCV 4.1 and YOLO.
 ~~~
