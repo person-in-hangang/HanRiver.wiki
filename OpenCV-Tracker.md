@@ -13,31 +13,38 @@ You also know the location in the previous frame and the direction and speed of 
 If you are running a face detector on a video and the person’s face get’s occluded by an object, the face detector will most likely fail. 
 A good tracking algorithm, on the other hand, will handle some level of occlusion.
 
+##  8 OpenCV Object Tracking Implementations
+
+You might be surprised to know that OpenCV includes eight (yes, eight!) separate object tracking implementations that you can use in your own computer vision applications.
+
+**1. BOOSTING Tracker**: Based on the same algorithm used to power the machine learning behind Haar cascades (AdaBoost), but like Haar cascades, is over a decade old. This tracker is slow and doesn’t work very well. Interesting only for legacy reasons and comparing other algorithms. (minimum OpenCV 3.0.0)
+
+**2. MIL Tracker**: Better accuracy than BOOSTING tracker but does a poor job of reporting failure. (minimum OpenCV 3.0.0)
+
+**3. KCF Tracker**: Kernelized Correlation Filters. Faster than BOOSTING and MIL. Similar to MIL and KCF, does not handle full occlusion well. (minimum OpenCV 3.1.0)
+
+**4. CSRT Tracker**: Discriminative Correlation Filter (with Channel and Spatial Reliability). Tends to be more accurate than KCF but slightly slower. (minimum OpenCV 3.4.2)
+
+**5. MedianFlow Tracker**: Does a nice job reporting failures; however, if there is too large of a jump in motion, such as fast moving objects, or objects that change quickly in their appearance, the model will fail. (minimum OpenCV 3.0.0)
+
+**6. TLD Tracker**: I’m not sure if there is a problem with the OpenCV implementation of the TLD tracker or the actual algorithm itself, but the TLD tracker was incredibly prone to false-positives. I do not recommend using this OpenCV object tracker. (minimum OpenCV 3.0.0)
+
+**7. MOSSE Tracker**: Very, very fast. Not as accurate as CSRT or KCF but a good choice if you need pure speed. (minimum OpenCV 3.4.1)
+
+**8. GOTURN Tracker**: The only deep learning-based object detector included in OpenCV. It requires additional model files to run (will not be covered in this post). My initial experiments showed it was a bit of a pain to use even though it reportedly handles viewing changes well (my initial experiments didn’t confirm this though). I’ll try to cover it in a future post, but in the meantime, take a look at Satya’s writeup. (minimum OpenCV 3.2.0)
+
+
 ##  What are the OpenCV Tracker Algorithms - CSRT tracker
+
+We use CSRT tracker. 
 
 In the Discriminative Correlation Filter with Channel and Spatial Reliability (DCF-CSR), we use the spatial reliability map for adjusting the filter support to the part of the selected region from the frame for tracking. 
 This ensures enlarging and localization of the selected region and improved tracking of the non-rectangular regions or objects.
  It uses only 2 standard features (HoGs and Colornames). It also operates at a comparatively lower fps (25 fps) but gives higher accuracy for object tracking.
 Higher accuracy, a little bit better speed is what CSRT gives us.
 
-<img src="https://user-images.githubusercontent.com/63892932/117403824-c0f6c700-af43-11eb-9539-4d1b1c175527.png" width="600">
+<img src="https://user-images.githubusercontent.com/63892932/118245104-531a4480-b4db-11eb-8ff6-2e0741bd45b2.png" width="600">
 
-## How It Works
-
-Prior detection systems repurpose classifiers or localizers to perform detection. They apply the model to an image at multiple locations and scales. High scoring regions of the image are considered detections.
-
-We use a totally different approach. We apply a single neural network to the full image. This network divides the image into regions and predicts bounding boxes and probabilities for each region. These bounding boxes are weighted by the predicted probabilities.
-
-Our model has several advantages over classifier-based systems. It looks at the whole image at test time so its predictions are informed by global context in the image. It also makes predictions with a single network evaluation unlike systems like R-CNN which require thousands for a single image. This makes it extremely fast, more than 1000x faster than R-CNN and 100x faster than Fast R-CNN. See our paper for more details on the full system.
-
-
-## YOLOv3 Architecture
-<img src="https://user-images.githubusercontent.com/63892932/117405653-eb964f00-af46-11eb-8fc9-90dba3d4d173.png" width="850">
-
-**YOLOv3 is similar in structure to the typical FPN above.**
-- The left side of the figure above is a typical SSD-like structure, with feature maps from the front of feature extract lacking expression.
-- To compensate for this, expand the size of the feature map back to deconvolution, as shown on the right, to pull out the high-level feature.
-- Used by concatting feature maps on the left and right (such as importing location information from the left) to improve expression
 
 ## How to load in Android
 
