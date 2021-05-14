@@ -15,7 +15,7 @@ If you are running a face detector on a video and the person’s face get’s oc
 A good tracking algorithm, on the other hand, will handle some level of occlusion.
 
 ##  8 OpenCV Object Tracking Implementations
-<img src="https://user-images.githubusercontent.com/63892932/118237044-c9b24480-b4d1-11eb-86d0-e798d93d485b.png" width="200">
+<img src="https://user-images.githubusercontent.com/63892932/118245477-d2a81380-b4db-11eb-8176-bc9993579301.png" width="200">
 
 You might be surprised to know that OpenCV includes eight (yes, eight!) separate object tracking implementations that you can use in your own computer vision applications.
 
