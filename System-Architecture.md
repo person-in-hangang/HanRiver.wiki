@@ -1,7 +1,7 @@
 # Architecture
 
 
-![](https://user-images.githubusercontent.com/32676310/116668959-f72ec680-a9d8-11eb-814b-7bb8522b276d.png)
+![](https://user-images.githubusercontent.com/32676310/118255418-3552dc80-b4e7-11eb-8d8f-5d66ec11fce4.png)
 ***
 
 **_Server receives information & processes data & sends it to 119 App_**
