@@ -1,13 +1,13 @@
 ***
-# Android Object Detection - OpenCV and YOLO
+# Android Object Tracking - OpenCV and YOLO and 
 ~~~
-Real time object detection Android application using OpenCV 4.1 and YOLO.
+Real time object detection & tracking in Android application using OpenCV 4.1 and YOLO.
 ~~~
 <img src="https://user-images.githubusercontent.com/63892932/116668592-88516d80-a9d8-11eb-85f8-4baa35cef2da.png" width="300">
 
 <img src="https://user-images.githubusercontent.com/63892932/116668385-57713880-a9d8-11eb-90a2-03c1e290fbe7.png" width="300">
 
-Author: Matteo Medioli
+<img src="https://user-images.githubusercontent.com/63892932/118237044-c9b24480-b4d1-11eb-86d0-e798d93d485b.png" width="300">
 
 YOLO: https://pjreddie.com/darknet/yolo/
 
@@ -82,14 +82,24 @@ In results the method writes all detections in preview frame as Mat objects.
 Theese Mat instances contain all information such as positions and labels of detected objects.
 ~~~
 
-**c) Draw bounding-box and labelling**
+**c) Tracking detected person and draw trajectory**
 ~~~
-Performing Non Maximum Suppression by YOLO, 
-in List<Mat> results are stored all coordinates of optimal bounding boxes 
-(the first 4 numbers are [center_x, center_y, width, height], 
-followed by all class probabilities). 
-classId is the corresponding index for label of detection in COCO Dataset list className.
+We'll follow the tracking in order of the following.
+
+1. Attach detector to tracking technology
+2. Detector detecting person →  Get Bounding Box
+3. Insert the box coordinates into the tracker
+4. Tracker Start tracking a person
+5. Stop tracking until person is drown
+6. Send Information To Server  using socket
 ~~~
+
+We have gone through several experiments and found that CSRT is the most suitable tracker for our project.
+The following is a list of trackers provided by OpenCT.
+<img src="https://user-images.githubusercontent.com/63892932/118237044-c9b24480-b4d1-11eb-86d0-e798d93d485b.png" width="300">
+
+
+
 ***
 # Socket programming & Google's FireBase 
 
