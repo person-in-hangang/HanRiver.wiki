@@ -16,6 +16,8 @@
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Tracking-Camera-Start-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Tracking-Camera-Api-Documentation)
 > * [OpenCV Tracker](https://github.com/person-in-hangang/HanRiver/wiki/OpenCV-Tracker)
+> * [YOLOv3](https://github.com/person-in-hangang/HanRiver/wiki/YOLOv3)
+> * [Network](https://github.com/person-in-hangang/HanRiver/wiki/Detection-Camera-Network)
 ### Server
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Server-Start-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Server-Api-Documentation)
