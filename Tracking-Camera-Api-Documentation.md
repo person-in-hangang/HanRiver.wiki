@@ -16,6 +16,7 @@
 
 
 # Tracking
+<img src="https://user-images.githubusercontent.com/63892932/118253882-6cc08980-b4e5-11eb-89f6-1fe6a5398ce1.png" width="350">
 
 ## private void processing()
 **Track the person & keep drawing the bounding box while tracking it.**
