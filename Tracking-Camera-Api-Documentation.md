@@ -29,6 +29,8 @@
 
 # Draw Trajectory
 <img src="https://user-images.githubusercontent.com/63892932/118253986-8b268500-b4e5-11eb-9842-73591386e96e.png" width="350">
+
+
 ## public void drawCallback(Canvas canvas)
 **Continue to draw paths while tracking.**
  * Parameter : canvas
