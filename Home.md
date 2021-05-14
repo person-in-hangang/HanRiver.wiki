@@ -2,8 +2,7 @@
 
 ## Graduation Project
 
-video link~~
-
+video link : https://youtu.be/liFreBQtg6E
 
 ***
 
