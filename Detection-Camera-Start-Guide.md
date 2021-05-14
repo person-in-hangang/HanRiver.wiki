@@ -99,7 +99,7 @@ The following is a list of trackers provided by OpenCT.
 
 <img src="https://user-images.githubusercontent.com/63892932/118237044-c9b24480-b4d1-11eb-86d0-e798d93d485b.png" width="300">
 
-more detail for CSRT tracker is in API page.
+more detail for CSRT tracker is in [API page](https://github.com/person-in-hangang/HanRiver/wiki/Tracking-Camera-Api-Documentation).
 
 ***
 # Socket programming & Google's FireBase 
