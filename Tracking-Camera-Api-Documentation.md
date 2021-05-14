@@ -18,6 +18,17 @@
 
 # Draw Trajectory
 
+## private void processing()
+**Track the person & keep drawing the bounding box while tracking it.**
+ * Key Variables : 
+    > mTargetLocked (boolean) : 
+    > first (boolean) :
+    > mProcessing (boolean)
+ * Parameter : None
+ * Return : None
+
+
+
 # Networking
 
 # Firebase
