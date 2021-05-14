@@ -2,7 +2,7 @@
 
 
 # Tracking Camera
-We implemented tracking using [this open source](https://github.com/longpth/Android-Object-Tracking-OpenCV). However, this open source required the user to drag the object to be tracked directly. But our project had to automatically target people and track them. So we put a detector that automatically detects peole in front of tracking. As a result, camera number 2 detects only humans and extracts bounding boxes. Then put the bounding box in the tracker and start tracking. 
+We implemented tracking using [open source](https://github.com/longpth/Android-Object-Tracking-OpenCV) [2]. However, this open source required the user to drag the object to be tracked directly. But our project had to automatically target people and track them. So we put a detector that automatically detects peole in front of tracking. As a result, camera number 2 detects only humans and extracts bounding boxes. Then put the bounding box in the tracker and start tracking. 
 When tracking, the bounding box becomes smaller and smaller as people move away from the camera. At this time, set the box size in advance to recognize that a person has fallen into the water, and stop tracking when the box size is reached.
  
 <img src ="https://user-images.githubusercontent.com/64126706/116671746-41657700-a9dc-11eb-8c38-49554d3d94f8.png" width = "350">
@@ -61,3 +61,7 @@ With [Firebase](https://firebase.google.com/), this application show graphs cont
 2. a pie graph showing the status of fall by bridge
 
 What is used here is the realtime database. The Firebase project was created and connected to the Android device (camera 1 & notice app). We used realtime DB to upload and download the data. When camera 1 uploads the drown information into the realtime DB, the notice app takes the information on its own. Camera 1 uploads date, time, and location of the bridge information to the database whenever a drown sign is detected. The notice app then takes the data, organizes them by date, and produces two graphs. Graphs are made with information from the last six months.
+
+# Reference
+
+[2] longpth/Android-Object-Tracking-OpenCV (link: https://github.com/longpth/Android-Object-Tracking-OpenCV)
