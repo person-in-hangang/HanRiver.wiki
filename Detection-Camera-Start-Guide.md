@@ -96,6 +96,7 @@ We'll follow the tracking in order of the following.
 
 We have gone through several experiments and found that CSRT is the most suitable tracker for our project.
 The following is a list of trackers provided by OpenCT.
+
 <img src="https://user-images.githubusercontent.com/63892932/118237044-c9b24480-b4d1-11eb-86d0-e798d93d485b.png" width="300">
 
 
