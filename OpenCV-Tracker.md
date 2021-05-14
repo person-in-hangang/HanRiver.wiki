@@ -1,5 +1,6 @@
 **reference**
 https://ehsangazar.com/object-tracking-with-opencv-fd18ccdd7369
+https://www.pyimagesearch.com/2018/07/30/opencv-object-tracking/
 
 ##  Object Tracking with OpenCV
 
@@ -14,6 +15,7 @@ If you are running a face detector on a video and the person’s face get’s oc
 A good tracking algorithm, on the other hand, will handle some level of occlusion.
 
 ##  8 OpenCV Object Tracking Implementations
+<img src="https://user-images.githubusercontent.com/63892932/118241980-c0c47180-b4d7-11eb-990a-30e448266bba.png" width="400">
 
 You might be surprised to know that OpenCV includes eight (yes, eight!) separate object tracking implementations that you can use in your own computer vision applications.
 
