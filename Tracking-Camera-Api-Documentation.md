@@ -21,12 +21,11 @@
 ## private void processing()
 **Track the person & keep drawing the bounding box while tracking it.**
  * Key Variables : 
-    > mTargetLocked (boolean) : 
-    > first (boolean) :
-    > mProcessing (boolean)
+    * mTargetLocked (boolean) : A variable that tell you whether a target is caught
+    * first (boolean) : A variable that tells you if you're the first person to catch it, if you're the first to draw a new box
+    * mProcessing (boolean) : A variable that tells if tracking is in progress, false, does not detect anyone else
  * Parameter : None
  * Return : None
-
 
 
 # Networking
