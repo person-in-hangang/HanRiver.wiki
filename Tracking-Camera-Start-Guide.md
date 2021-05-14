@@ -153,18 +153,18 @@ When the Firebase is set, the location of the bridge where the current camera is
 
 
 ***
-## 3. How to detect a fall properly
+## 3. How to tracking 
 ~~~
 1. Run smartphone application.
 ~~~
 ~~~
-2. Place the camera in a place where it is assumed to be on the bridge.
+2. Place the camera in a place where it is assumed to be under the bridge.
 ~~~
 ~~~
-3. Detect a person crossing from left to right on the line.
+3. Detect & Tracking a person and drawing trajectory of bounding boxs
 ~~~
-<img src="https://user-images.githubusercontent.com/63892932/116662092-4d4b3c00-a9d0-11eb-98f6-e2044bbede13.png" width="300">
-
+<img src="https://user-images.githubusercontent.com/63892932/118241930-b1452880-b4d7-11eb-8a6c-92fe564b5937.png" width="300">
+<img src="https://user-images.githubusercontent.com/63892932/118241980-c0c47180-b4d7-11eb-990a-30e448266bba.png" width="300">
 ~~~
 4. Remember, people only sense when they cross from left to right of the line.
 ~~~
