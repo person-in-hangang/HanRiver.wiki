@@ -82,7 +82,10 @@ In results the method writes all detections in preview frame as Mat objects.
 Theese Mat instances contain all information such as positions and labels of detected objects.
 ~~~
 
-**c) Tracking detected person and draw trajectory**
+
+## 4. How tracking works: CameraFragment.java
+
+**Tracking detected person and draw trajectory**
 ~~~
 We'll follow the tracking in order of the following.
 
