@@ -26,7 +26,30 @@ This picture and location info of fallen point are sent to server.
 
 # Notice App
 ## Notice
+On the notice tab of the notice app, you can check the photos of the moment a person fell, the information of the person's body, the photos of the path where the person fell, and the location of the accident occurred. And the notice tab is divided into three blocks.
 
+### First Block
+First, in the first block, information from camera 1 can be seen. 
+
+<img src="https://user-images.githubusercontent.com/64126706/118223546-83061f80-b4bc-11eb-8f44-f970fe7843bc.png" width="280">
+
+Camera 1's information is a picture of the moment a person fell. However, the application receives this information from the server. In this block, you can see pictures of the moment a person fell on the bridge.
+
+### Second Block
+In the second block, user can check the information of the fallen person sent by the server.
+
+<img src="https://user-images.githubusercontent.com/64126706/118223575-93b69580-b4bc-11eb-804b-133e608a7258.png" width="280">
+
+This information is extracted by the server with a picture received from Camera 1. There is information on how old a person is and what he or she looks like and what he or she was wearing. And we can know the time of the fallen.
+
+### Third Block
+In the third block, user can check trajectory picture and latitude, longitude information of accident point.
+
+<img src="https://user-images.githubusercontent.com/64126706/118223595-9e712a80-b4bc-11eb-8ceb-12488f6e2701.png" width="280">
+
+A picture of the trajectory sent by Camera 2 to the server immediately enters the application and displays it. And the latitude and longitude of the place are exposed under the picture. If you press the '지도보기' button at the top of the block, you can check the location corresponding to latitude and longitude on Google Maps.
+
+In addition, the user can initialize all blocks by pressing the reset button on the first block. Then user can receive new information again.
 
 ## Graph
 The notice app's graph tab provide drown information using database.
