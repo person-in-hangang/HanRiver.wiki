@@ -35,3 +35,21 @@
 * parameter: client_socket, address
 * return: nothing
 
+***
+
+# RootNet
+
+## root_demo()
+**Function to run RootNet**
+* parameter : bounding box, image's byte array
+* return : pose_demo(bbox_list, float(depth), img_array)
+
+***
+
+# PoseNet
+
+## pose_demo()
+**Function to run PoseNet**
+* parameter : boudning box, root depth, image's byte array
+* return : calculated person's height
+
