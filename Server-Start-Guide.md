@@ -43,7 +43,10 @@ This project offer **pre-trained** RootNet and PoseNet model.
 If you want to **newly train model**, Please refer [RootNet](https://github.com/mks0601/3DMPPE_ROOTNET_RELEASE) part and [PoseNet](https://github.com/mks0601/3DMPPE_POSENET_RELEASE) part.
 
 ## Reference
-[1] : https://arxiv.org/abs/1907.11346
-[2] : https://github.com/valencebond/Strong_Baseline_of_Pedestrian_Attribute_Recognition13
-[3] : https://github.com/mks0601/3DMPPE_ROOTNET_RELEASE
-[4] : https://github.com/mks0601/3DMPPE_POSENET_RELEASE
+[1] :  Camera Distance-aware Top-down Approach for 3D Multi-person Pose Estimation from a Single RGB Image (ICCV 2019), https://arxiv.org/abs/1907.11346
+
+[2] : Pedestrain Attribute Recognition, https://github.com/valencebond/Strong_Baseline_of_Pedestrian_Attribute_Recognition13
+
+[3] : RootNet, https://github.com/mks0601/3DMPPE_ROOTNET_RELEASE
+
+[4] : PoseNet, https://github.com/mks0601/3DMPPE_POSENET_RELEASE
