@@ -7,6 +7,7 @@ Real time object detection Android application using OpenCV 4.1 and YOLO.
 
 <img src="https://user-images.githubusercontent.com/63892932/116668385-57713880-a9d8-11eb-90a2-03c1e290fbe7.png" width="300">
 
+
 Author: Matteo Medioli
 
 YOLO: https://pjreddie.com/darknet/yolo/
