@@ -40,5 +40,12 @@
 # Networking
 
 ## public void send_server(Bitmap bm)
-**
-# Firebase
+**send trajectory**
+ * Parameter : bitmap
+ * Return : None
+
+## public void send_server2(double x, double y)
+**send coordinate**
+ * Parameter : double x, double y
+ * Return : None
+
