@@ -55,11 +55,21 @@ On September 9 last year, a man who lived on the second floor of a studio apartm
 Strangely thought, the landlord checked the CCTV footage and reported it to the police.
 
 ## 2. Target Client
-|Target client|Expectation effectiveness|
-|:--:|:--:|
-|(local) government| |
-|building or store owner| | 
-|individual| |
+### (local) government
+**Expectation effectiveness**
+* Creating a safe social atmosphere
+* Users can quickly judge situations that can cause a stir in society and take action
+* Realize the public interest
+
+### building or store owner
+**Expectation effectiveness**
+* Notification of theft of goods in buildings and stores
+* Intruder Alert
+
+### individual
+**Expectation effectiveness**
+* Users can watch children and pets
+* Residential Intruder Alert
 
 # SWOT
 <img src="https://user-images.githubusercontent.com/32676310/117425998-5acb6d80-af5e-11eb-909a-4047eeb1adfd.JPG" width = "1000">
