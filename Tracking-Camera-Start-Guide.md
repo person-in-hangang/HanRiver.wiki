@@ -153,7 +153,7 @@ When the Firebase is set, the location of the bridge where the current camera is
 
 
 ***
-## 3. How to tracking 
+## 3. How to tracking a person
 ~~~
 1. Run smartphone application.
 ~~~
@@ -165,14 +165,16 @@ When the Firebase is set, the location of the bridge where the current camera is
 ~~~
 <img src="https://user-images.githubusercontent.com/63892932/118241930-b1452880-b4d7-11eb-8a6c-92fe564b5937.png" width="300">
 <img src="https://user-images.githubusercontent.com/63892932/118241980-c0c47180-b4d7-11eb-990a-30e448266bba.png" width="300">
+
+
 ~~~
-4. Remember, people only sense when they cross from left to right of the line.
+4. Tracking ends when the bounding box is small enough to assume that a person has fallen. The size of this box was arbitrarily determined by experiments with dolls several times.
 ~~~
 ~~~
-5. Then, the app sends a picture and bounding box information of falling moment to the connected server.
+5. Then, the app sends a picture of trajectory and location information of falling moment to the connected server.
 ~~~
 
 
 1. This [website](https://developer.android.com/studio/install) is guide to install Android Studio.
 
-2. We used Galaxy Tab S4(Detection).
+2. We used Galaxy Tab S4(Tracking).
