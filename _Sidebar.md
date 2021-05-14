@@ -15,6 +15,7 @@
 ### Tracking Camera
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Tracking-Camera-Start-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Tracking-Camera-Api-Documentation)
+> * [OpenCV Tracker](https://github.com/person-in-hangang/HanRiver/wiki/OpenCV-Tracker)
 ### Server
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Server-Start-Guide)
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Server-Api-Documentation)
