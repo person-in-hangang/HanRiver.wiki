@@ -1,6 +1,6 @@
 # Detection
 
-<img src="https://user-images.githubusercontent.com/63892932/118247937-b659a600-b4de-11eb-8c86-cf1feaa1ccc5.png" width="500">
+<img src="https://user-images.githubusercontent.com/63892932/118247937-b659a600-b4de-11eb-8c86-cf1feaa1ccc5.png" width="350">
 
 ## public Mat onCameraFrame(CvCameraViewFrame inputFrame)
 **Real-time Sensing & Frame Flow Creation Function**
