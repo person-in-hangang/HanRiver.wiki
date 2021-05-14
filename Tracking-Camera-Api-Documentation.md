@@ -38,7 +38,9 @@
 
 
 # Networking
-<img src="https://user-images.githubusercontent.com/63892932/118254639-44855a80-b4e6-11eb-9c50-9adee8b3d59a.png" width="350">
+<img src="https://user-images.githubusercontent.com/63892932/118254639-44855a80-b4e6-11eb-9c50-9adee8b3d59a.png" width="600">
+
+
 ## public void send_server(Bitmap bm)
 **send trajectory**
  * Parameter : bitmap
