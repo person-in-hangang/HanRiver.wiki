@@ -50,19 +50,18 @@ Higher accuracy, a little bit better speed is what CSRT gives us.
 
 ## How to load in Android
 
-Load convolutional net from *.cfg and *.weights files and read labels name (COCO Dataset) 
-in assets folder when calls onCameraViewStarted() using Dnn.readNetFromDarknet(String path_cfg, String path_weights).
-NOTE: this repo doesn't contain weights file. You have to download it from YOLO site.
+In openCVLibrary - java - o.o.tracking
+
+<img src="https://user-images.githubusercontent.com/63892932/118245901-48ac7a80-b4dc-11eb-9617-32374af66c6a.png" width="400">
+
+
+Load tracker in package com.p4f.objecttracking
 
 **In Android**
 
 
 ~~~
-    @Override
-    public void onCameraViewStarted(int width, int height) {
-
-        String modelConfiguration = getAssetsFile("yolov3-tiny.cfg", this);
-        String modelWeights = getAssetsFile("yolov3-tiny.weights", this); 
-        net = Dnn.readNetFromDarknet(modelConfiguration, modelWeights); 
-    }
+   mTracker = TrackerCSRT.create(); 
+                mTracker.init(mImageGrabInit, mInitRectangle); //initalize tracker
+                first=false; 
 ~~~
