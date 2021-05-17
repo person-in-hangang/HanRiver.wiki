@@ -31,4 +31,4 @@
 2. [API Documentation](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App-Api-Documentation)
 > * [Firebase](https://github.com/person-in-hangang/HanRiver/wiki/Firebase)
 > * [Google Map](https://github.com/person-in-hangang/HanRiver/wiki/Google-Map)
-> * [Network](https://github.com/person-in-hangang/HanRiver/wiki/Network)
+> * [Network](https://github.com/person-in-hangang/HanRiver/wiki/Notice-APP-Network)
