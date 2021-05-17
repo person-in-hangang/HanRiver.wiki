@@ -41,7 +41,7 @@
 
 # RootNet
 
-<img src="https://user-images.githubusercontent.com/32676310/118251482-9a580380-b4e2-11eb-8580-44f3279c2436.JPG" width="800">
+<img src="https://user-images.githubusercontent.com/32676310/118251482-9a580380-b4e2-11eb-8580-44f3279c2436.JPG" width="300">
 
 ## root_demo()
 **Function to run RootNet**
