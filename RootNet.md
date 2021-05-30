@@ -6,4 +6,9 @@ The RootNet estimates the `camera-centered coordinates` of the human root, R = (
 
 The estimated 2D image coordinates are `back-projected` to the `camera-centered coordinate` space using the estimated `depth value`, which becomes the final output.
 
-reference : [https://github.com/mks0601/3DMPPE_ROOTNET_RELEASE](https://github.com/mks0601/3DMPPE_ROOTNET_RELEASE)
+reference : [https://arxiv.org/abs/1907.11346](https://arxiv.org/abs/1907.11346)
+
+
+***
+
+### Performance
