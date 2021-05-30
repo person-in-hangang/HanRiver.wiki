@@ -22,6 +22,27 @@ This picture and location info of fallen point are sent to server.
 > Tracker performance was important to track the falling person well. Therefore, we chose CSRT, the best performing tracker, after trying all 8 trackers provided in openCV 3.4.8. Several trackers, such as MedianFlow and KCF, missed objects while tracking or failed to follow fast-moving objects to the end. However, CSRT does not miss objects and follows objects that move fast without any problems.
 
 # Server
+On the server, it manages everything in an integrated way on the server. Communication is possible through the server, and when information is exchanged, everything goes through the server.
+
+<img src ="https://user-images.githubusercontent.com/32676310/120095702-485de180-c162-11eb-87cb-b9a210c5d26f.png" width = "350">
+
+A thread is created for each communication flow and managed by the server. Using multithreading, each piece of information can be retrieved separately.
+And also, Most of the big functions are handled by the server. Big features include RootNet, PoseNet, PAR, etc.
+
+### RootNet
+<img src ="https://user-images.githubusercontent.com/32676310/120095815-f4073180-c162-11eb-8b09-36eacc7cc2a3.JPG" width = "350">
+
+The RootNet estimates the camera-centered coordinates of the human root, R = (xR, yR, ZR) from a cropped human image.
+The estimated 2D image coordinates are back-projected to the camera-centered coordinate space using the estimated depth value, which becomes the final output.
+
+### PoseNet
+<img src ="https://user-images.githubusercontent.com/32676310/120095851-32045580-c163-11eb-9dd9-1ef0e2a7e1ed.png" width = "400">
+
+The PoseNet estimates the root-relative 3D pose from a cropped human image.
+The first part is the backbone, which extracts a useful global feature from the cropped human image using ResNet.
+The second, the pose estimation part takes a feature map from the backbone part and upsamples it using three consecutive deconvolutional layers with batch normalization layers and ReLU activation function. A 1-by-1 convolution is applied to the upsampled feature map to produce the 3D heatmaps for each joint.
+
+### PAR
 
 
 # Notice App
