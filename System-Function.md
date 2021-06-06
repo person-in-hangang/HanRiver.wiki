@@ -1,6 +1,6 @@
 # Detection Camera
 
-We implemented tracking using [open source](https://github.com/matteomedioli/AndroidObjectDetection-OpenCV). This open source was simply to detect multiple objects, but we transformed it to detect when a person is out of a particular location, capture the moment, and extract multiple information, such as bounding boxes and photographs.
+We implemented tracking using [open source](https://github.com/matteomedioli/AndroidObjectDetection-OpenCV) [1]. This open source was simply to detect multiple objects, but we transformed it to detect when a person is out of a particular location, capture the moment, and extract multiple information, such as bounding boxes and photographs.
 
 
 As a result, camera 1 sends alarms to the server, extracts bounding box information, and captures photos when a person crosses the line assumed to be a railing.
@@ -139,4 +139,5 @@ What is used here is the realtime database. The Firebase project was created and
 
 # Reference
 
+[1] https://github.com/matteomedioli/AndroidObjectDetection-OpenCV
 [2] longpth/Android-Object-Tracking-OpenCV (link: https://github.com/longpth/Android-Object-Tracking-OpenCV)
