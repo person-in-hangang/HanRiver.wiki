@@ -13,5 +13,19 @@ Pedestrian attribute recognition is to predict multiple attributes of pedestrian
 
 PA100K[[Paper](https://openaccess.thecvf.com/content_ICCV_2017/papers/Liu_HydraPlus-Net_Attentive_Deep_ICCV_2017_paper.pdf)][[Github](https://github.com/xh-liu/HydraPlus-Net)]
 
+You just download annotation file.
+~~~
+./dataset/pa100k/annotation.mat
+~~~
 
 PA-100K is a recent-proposed large pedestrian attribute dataset, with 100,000 images in total collected from outdoor surveillance cameras. It is split into 80,000 images for the training set, and 10,000 for the validation set and 10,000 for the test set. This dataset is labeled by 26 binary attributes. The common features existing in both selected dataset is that the images are blurry due to the relatively low resolution and the positive ratio of each binary attribute is low.
+
+
+## Pretrained Models
+
+Pretrained models are provided now at [Google Drive](https://drive.google.com/drive/folders/1t2SG7-jAalF8gx3uvApA6hUzVh_lR-y0).
+
+~~~
+./dataset/pa100k_ckpt_max.pth
+~~~
+
