@@ -1,6 +1,44 @@
 # Detection Camera
 
+We implemented tracking using [open source](https://github.com/matteomedioli/AndroidObjectDetection-OpenCV). This open source was simply to detect multiple objects, but we transformed it to detect when a person is out of a particular location, capture the moment, and extract multiple information, such as bounding boxes and photographs.
 
+
+As a result, camera 1 sends alarms to the server, extracts bounding box information, and captures photos when a person crosses the line assumed to be a railing.
+
+
+The sequence of implementations is described.
+
+Drop detection is based on the computer vision library openCV on Android.
+And I got a box of objects using yolov3. – Yolo is the fastest.
+
+
+<img src ="https://user-images.githubusercontent.com/63892932/120920586-790dc000-c6fa-11eb-83b8-e380827eb92f.png" width = "350">
+
+
+Using this, we hypothesized (1) fixing the camera on the railing of the bridge, and drew a virtual line on the screen called the railing.
+(2)And when a human object is detected, draw a bounding box.
+
+
+<img src ="https://user-images.githubusercontent.com/63892932/120920591-7dd27400-c6fa-11eb-8ba6-353a831a64b7.png" width = "350">
+
+
+(3) And when the bounding box crosses the imaginary line from left to right, it is determined that the person has fallen.
+(4)And I send the picture of the drop and the information of the bounding box to the server.
+(5)If a person is detected once on the right side of the line, i.e., dropped,
+We solved the problem that the same person was deemed to have fallen several times by not detecting it until it was detected on the left again.
+
+<img src ="https://user-images.githubusercontent.com/63892932/120920676-ee799080-c6fa-11eb-9207-854af4b0ad5a.png" width = "350">
+
+And additionally, when a fall was detected, the camera was uploaded to the database, such as the Han River Bridge, Mapo Bridge, and visual information when it fell.
+
+
+4. And as for the performance of detail,
+When comparing how well each detected object is, the cup took a long time, and the human detail was the best.
+
+(2) So I adjusted the frame size appropriately.
+Growing the frame size gives us more accurate results.
+People can detail the frame size well enough just by making it 128, so we set the frame size to 128 for faster speed.
+So we focused on detecting people as quickly as possible.
 # Tracking Camera
 We implemented tracking using [open source](https://github.com/longpth/Android-Object-Tracking-OpenCV) [2]. However, this open source required the user to drag the object to be tracked directly. But our project had to automatically target people and track them. So we put a detector that automatically detects peole in front of tracking. As a result, camera number 2 detects only humans and extracts bounding boxes. Then put the bounding box in the tracker and start tracking. 
 When tracking, the bounding box becomes smaller and smaller as people move away from the camera. At this time, set the box size in advance to recognize that a person has fallen into the water, and stop tracking when the box size is reached.
