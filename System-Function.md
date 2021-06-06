@@ -11,7 +11,9 @@ The sequence of implementations is described.
 
 <img src="https://user-images.githubusercontent.com/63892932/116668592-88516d80-a9d8-11eb-85f8-4baa35cef2da.png" width="200">
 
-<img src="https://user-images.githubusercontent.com/63892932/116668385-57713880-a9d8-11eb-90a2-03c1e290fbe7.png" width="200">
+<img src="https://user-images.githubusercontent.com/63892932/116668385-57713880-a9d8-11eb-90a2-03c1e290fbe7.png" width="150">
+
+
 Drop detection is based on the computer vision library openCV on Android.
 And I got a box of objects using yolov3. – Yolo is the fastest.
 
