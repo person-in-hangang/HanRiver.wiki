@@ -98,7 +98,9 @@ The second, the pose estimation part takes a feature map from the backbone part 
 
 ### PAR
 
-<img src="https://user-images.githubusercontent.com/63892932/120917739-d0f0fa80-c6eb-11eb-8596-757eac133bc3.png" width="800">
+We implemented PAR-Pedestrian Attribute Recognition using [open source(https://github.com/valencebond/Strong_Baseline_of_Pedestrian_Attribute_Recognition13) [4]. 
+
+<img src="https://user-images.githubusercontent.com/63892932/120917739-d0f0fa80-c6eb-11eb-8596-757eac133bc3.png" width="500">
 
 Pedestrian attribute recognition is to predict multiple attributes of pedestrian images as semantic descriptions in video surveillance, such as age, gender and clothing.
 
@@ -155,3 +157,5 @@ What is used here is the realtime database. The Firebase project was created and
 [1] https://github.com/matteomedioli/AndroidObjectDetection-OpenCV
 
 [2] longpth/Android-Object-Tracking-OpenCV (link: https://github.com/longpth/Android-Object-Tracking-OpenCV)
+
+[4] https://github.com/valencebond/Strong_Baseline_of_Pedestrian_Attribute_Recognition13
