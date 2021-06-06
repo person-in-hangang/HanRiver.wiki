@@ -24,7 +24,7 @@
 > * [Network](https://github.com/person-in-hangang/HanRiver/wiki/Server-Network)
 > * [RootNet](https://github.com/person-in-hangang/HanRiver/wiki/RootNet)
 > * [PoseNet](https://github.com/person-in-hangang/HanRiver/wiki/PoseNet)
-> * [PAR](https://github.com/person-in-hangang/HanRiver/wiki/Pedestrian-Attribute-Recognition/_edit)
+> * [PAR](https://github.com/person-in-hangang/HanRiver/wiki/Pedestrian-Attribute-Recognition)
 
 ### Notice App
 1. [Starting Guide](https://github.com/person-in-hangang/HanRiver/wiki/Notice-App-Start-Guide)
