@@ -61,7 +61,8 @@
 
 # PAR - Pedestrian Attribute Recognition
 
-<img src="https://user-images.githubusercontent.com/32676310/118251600-bfe50d00-b4e2-11eb-8960-52c5ebb8a8cd.png" width="800">
+<img src="https://user-images.githubusercontent.com/63892932/120917453-625f6d00-c6ea-11eb-95b3-ebab62fc82a5.png" width="400">
+<img src="https://user-images.githubusercontent.com/63892932/120917467-74d9a680-c6ea-11eb-80d7-b4808e52a0c4.png" width="400">
 
 ## PAR(img)
 **Function to implement attribute recognition for detected person**
