@@ -59,3 +59,22 @@
 * parameter : boudning box, root depth, image's byte array
 * return : calculated person's height
 
+# PAR - Pedestrian Attribute Recognition
+
+<img src="https://user-images.githubusercontent.com/32676310/118251600-bfe50d00-b4e2-11eb-8960-52c5ebb8a8cd.png" width="800">
+
+## PAR(img)
+**Function to implement attribute recognition for detected person**
+* parameter : Image of a person cut with a bounding box
+* return : attribute list of 3 most likely labels
+
+## get_reload_weight(model_path, model)
+**Function to setting pretrained PAR model**
+* parameter : pretrained model path, model (resnet50+BaseClassifier)
+* return : model 
+
+## get_labels(dataset='PA100k')
+**Function to get labels(person's attribute) about PA100k dataset**
+* parameter : dataset
+* return : list of labels (PA100k has 26 labels)
+
