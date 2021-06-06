@@ -98,7 +98,7 @@ The second, the pose estimation part takes a feature map from the backbone part 
 
 ### PAR
 
-We implemented PAR-Pedestrian Attribute Recognition using [open source(https://github.com/valencebond/Strong_Baseline_of_Pedestrian_Attribute_Recognition13) [4]. 
+We implemented PAR-Pedestrian Attribute Recognition using [open source](https://github.com/valencebond/Strong_Baseline_of_Pedestrian_Attribute_Recognition13) [4]. 
 
 <img src="https://user-images.githubusercontent.com/63892932/120917739-d0f0fa80-c6eb-11eb-8596-757eac133bc3.png" width="500">
 
