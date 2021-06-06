@@ -16,6 +16,7 @@ And I got a box of objects using yolov3. – Yolo is the fastest.
 
 
 Using this, we hypothesized (1) fixing the camera on the railing of the bridge, and drew a virtual line on the screen called the railing.
+
 (2)And when a human object is detected, draw a bounding box.
 
 
@@ -23,7 +24,9 @@ Using this, we hypothesized (1) fixing the camera on the railing of the bridge, 
 
 
 (3) And when the bounding box crosses the imaginary line from left to right, it is determined that the person has fallen.
+
 (4)And I send the picture of the drop and the information of the bounding box to the server.
+
 (5)If a person is detected once on the right side of the line, i.e., dropped,
 We solved the problem that the same person was deemed to have fallen several times by not detecting it until it was detected on the left again.
 
@@ -32,13 +35,19 @@ We solved the problem that the same person was deemed to have fallen several tim
 And additionally, when a fall was detected, the camera was uploaded to the database, such as the Han River Bridge, Mapo Bridge, and visual information when it fell.
 
 
+<img src ="https://user-images.githubusercontent.com/63892932/120920599-875bdc00-c6fa-11eb-94ba-cafb655b4739.png" width = "350">
+
 4. And as for the performance of detail,
 When comparing how well each detected object is, the cup took a long time, and the human detail was the best.
 
-(2) So I adjusted the frame size appropriately.
+(2) So We adjusted the frame size appropriately.
 Growing the frame size gives us more accurate results.
 People can detail the frame size well enough just by making it 128, so we set the frame size to 128 for faster speed.
 So we focused on detecting people as quickly as possible.
+
+
+
+
 # Tracking Camera
 We implemented tracking using [open source](https://github.com/longpth/Android-Object-Tracking-OpenCV) [2]. However, this open source required the user to drag the object to be tracked directly. But our project had to automatically target people and track them. So we put a detector that automatically detects peole in front of tracking. As a result, camera number 2 detects only humans and extracts bounding boxes. Then put the bounding box in the tracker and start tracking. 
 When tracking, the bounding box becomes smaller and smaller as people move away from the camera. At this time, set the box size in advance to recognize that a person has fallen into the water, and stop tracking when the box size is reached.
