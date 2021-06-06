@@ -16,7 +16,7 @@ Server consists of official [PyTorch](https://pytorch.org/) implementation of [1
 
 `Python 3.6 version with PyCharm is used for development`
 
-## Start Guide
+## Start Guide For Socket Programming
 
 1. Install [Python](https://www.python.org/) and Python development tool (ex. [PyCharm](https://www.jetbrains.com/ko-kr/pycharm/download/#section=windows)) on your computer
 
@@ -41,6 +41,16 @@ Server consists of official [PyTorch](https://pytorch.org/) implementation of [1
 This project offer **pre-trained** RootNet and PoseNet model.
 
 If you want to **newly train model**, Please refer [RootNet](https://github.com/mks0601/3DMPPE_ROOTNET_RELEASE) part and [PoseNet](https://github.com/mks0601/3DMPPE_POSENET_RELEASE) part.
+
+## Start Guide For pedestrian attribute recognition
+
+1. Download and prepare the dataset and pretrained model as follow:
+
+PA100K [Links](https://drive.google.com/drive/folders/0B5_Ra3JsEOyOUlhKM0VPZ1ZWR2M)
+~~~
+./dataset/pa100k/annotation.mat
+./dataset/pa100k_ckpt_max.pth
+~~~
 
 ## Reference
 [1] :  Camera Distance-aware Top-down Approach for 3D Multi-person Pose Estimation from a Single RGB Image (ICCV 2019), https://arxiv.org/abs/1907.11346
