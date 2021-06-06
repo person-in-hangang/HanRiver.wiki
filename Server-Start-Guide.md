@@ -5,7 +5,7 @@ Server consists of official [PyTorch](https://pytorch.org/) implementation of [1
 * **Camera Distance-aware Top-down Approach for 3D Multi-person Pose Estimation from a Single RGB Image (ICCV 2019)** contains [3][RootNet](https://github.com/mks0601/3DMPPE_ROOTNET_RELEASE) part and [4][PoseNet](https://github.com/mks0601/3DMPPE_POSENET_RELEASE) part.
 
 * **RootNet & PoseNet** : These are used to estimate person's height & fallen detection
-* **Pedestrain Attribute Recognition(PAR)** : This is used to estimate person's three most probable features [2] [Pedestrain Attribute Recognition](https://github.com/valencebond/Strong_Baseline_of_Pedestrian_Attribute_Recognition13). 
+* **Pedestrain Attribute Recognition(PAR)** : This is used to estimate person's three most probable features contains [2] [Pedestrain Attribute Recognition](https://github.com/valencebond/Strong_Baseline_of_Pedestrian_Attribute_Recognition13). 
 
 
 ## Dependencies
