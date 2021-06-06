@@ -8,6 +8,10 @@ As a result, camera 1 sends alarms to the server, extracts bounding box informat
 
 The sequence of implementations is described.
 
+
+<img src="https://user-images.githubusercontent.com/63892932/116668592-88516d80-a9d8-11eb-85f8-4baa35cef2da.png" width="200">
+
+<img src="https://user-images.githubusercontent.com/63892932/116668385-57713880-a9d8-11eb-90a2-03c1e290fbe7.png" width="200">
 Drop detection is based on the computer vision library openCV on Android.
 And I got a box of objects using yolov3. – Yolo is the fastest.
 
@@ -15,19 +19,20 @@ And I got a box of objects using yolov3. – Yolo is the fastest.
 <img src ="https://user-images.githubusercontent.com/63892932/120920586-790dc000-c6fa-11eb-83b8-e380827eb92f.png" width = "350">
 
 
-Using this, we hypothesized (1) fixing the camera on the railing of the bridge, and drew a virtual line on the screen called the railing.
+Using this, we hypothesized
+1. fixing the camera on the railing of the bridge, and drew a virtual line on the screen called the railing.
 
-(2)And when a human object is detected, draw a bounding box.
+2. And when a human object is detected, draw a bounding box.
 
 
 <img src ="https://user-images.githubusercontent.com/63892932/120920591-7dd27400-c6fa-11eb-8ba6-353a831a64b7.png" width = "350">
 
 
-(3) And when the bounding box crosses the imaginary line from left to right, it is determined that the person has fallen.
+3.  And when the bounding box crosses the imaginary line from left to right, it is determined that the person has fallen.
 
-(4)And I send the picture of the drop and the information of the bounding box to the server.
+4. And I send the picture of the drop and the information of the bounding box to the server.
 
-(5)If a person is detected once on the right side of the line, i.e., dropped,
+5. If a person is detected once on the right side of the line, i.e., dropped,
 We solved the problem that the same person was deemed to have fallen several times by not detecting it until it was detected on the left again.
 
 <img src ="https://user-images.githubusercontent.com/63892932/120920676-ee799080-c6fa-11eb-9207-854af4b0ad5a.png" width = "350">
@@ -37,7 +42,7 @@ And additionally, when a fall was detected, the camera was uploaded to the datab
 
 <img src ="https://user-images.githubusercontent.com/63892932/120920723-38fb0d00-c6fb-11eb-9afd-f23a713baea6.png" width = "800">
 
-And as for the performance of detail,
+**And as for the performance of detail,**
 When comparing how well each detected object is, the cup took a long time, and the human detail was the best.
 
 So We adjusted the frame size appropriately.
