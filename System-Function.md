@@ -100,13 +100,16 @@ The second, the pose estimation part takes a feature map from the backbone part 
 
 We implemented PAR-Pedestrian Attribute Recognition using [open source](https://github.com/valencebond/Strong_Baseline_of_Pedestrian_Attribute_Recognition13) [4]. 
 
+
 <img src="https://user-images.githubusercontent.com/63892932/120917739-d0f0fa80-c6eb-11eb-8596-757eac133bc3.png" width="500">
+
 
 Pedestrian attribute recognition is to predict multiple attributes of pedestrian images as semantic descriptions in video surveillance, such as age, gender and clothing.
 
 
 <img src="https://user-images.githubusercontent.com/63892932/120917453-625f6d00-c6ea-11eb-95b3-ebab62fc82a5.png" width="300">
 <img src="https://user-images.githubusercontent.com/63892932/120917467-74d9a680-c6ea-11eb-80d7-b4808e52a0c4.png" width="300">
+
 This technique uses PAR, namely pedestrian feature extraction algorithms.
 Previously, the Python server manages socket communication and predicts the transferee, and additionally implements it.
 
