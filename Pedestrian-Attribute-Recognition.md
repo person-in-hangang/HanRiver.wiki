@@ -31,3 +31,5 @@ Pretrained models are provided now at [Google Drive](https://drive.google.com/dr
 ./dataset/pa100k_ckpt_max.pth
 ~~~
 
+<img src="https://user-images.githubusercontent.com/63892932/120917453-625f6d00-c6ea-11eb-95b3-ebab62fc82a5.png" width="400">
+<img src="https://user-images.githubusercontent.com/63892932/120917467-74d9a680-c6ea-11eb-80d7-b4808e52a0c4.png" width="400">
