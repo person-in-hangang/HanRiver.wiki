@@ -35,12 +35,12 @@ We solved the problem that the same person was deemed to have fallen several tim
 And additionally, when a fall was detected, the camera was uploaded to the database, such as the Han River Bridge, Mapo Bridge, and visual information when it fell.
 
 
-<img src ="https://user-images.githubusercontent.com/63892932/120920599-875bdc00-c6fa-11eb-94ba-cafb655b4739.png" width = "350">
+<img src ="https://user-images.githubusercontent.com/63892932/120920723-38fb0d00-c6fb-11eb-9afd-f23a713baea6.png" width = "800">
 
-4. And as for the performance of detail,
+And as for the performance of detail,
 When comparing how well each detected object is, the cup took a long time, and the human detail was the best.
 
-(2) So We adjusted the frame size appropriately.
+So We adjusted the frame size appropriately.
 Growing the frame size gives us more accurate results.
 People can detail the frame size well enough just by making it 128, so we set the frame size to 128 for faster speed.
 So we focused on detecting people as quickly as possible.
