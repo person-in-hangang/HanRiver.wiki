@@ -140,4 +140,5 @@ What is used here is the realtime database. The Firebase project was created and
 # Reference
 
 [1] https://github.com/matteomedioli/AndroidObjectDetection-OpenCV
+
 [2] longpth/Android-Object-Tracking-OpenCV (link: https://github.com/longpth/Android-Object-Tracking-OpenCV)
