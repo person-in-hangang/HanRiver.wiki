@@ -18,7 +18,7 @@ Drop detection is based on the computer vision library openCV on Android.
 And I got a box of objects using yolov3. – Yolo is the fastest.
 
 
-<img src ="https://user-images.githubusercontent.com/63892932/120920586-790dc000-c6fa-11eb-83b8-e380827eb92f.png" width = "350">
+<img src ="https://user-images.githubusercontent.com/63892932/120920586-790dc000-c6fa-11eb-83b8-e380827eb92f.png" width = "250">
 
 
 Using this, we hypothesized
@@ -27,7 +27,7 @@ Using this, we hypothesized
 2. And when a human object is detected, draw a bounding box.
 
 
-<img src ="https://user-images.githubusercontent.com/63892932/120920591-7dd27400-c6fa-11eb-8ba6-353a831a64b7.png" width = "350">
+<img src ="https://user-images.githubusercontent.com/63892932/120920591-7dd27400-c6fa-11eb-8ba6-353a831a64b7.png" width = "250">
 
 
 3.  And when the bounding box crosses the imaginary line from left to right, it is determined that the person has fallen.
@@ -37,12 +37,12 @@ Using this, we hypothesized
 5. If a person is detected once on the right side of the line, i.e., dropped,
 We solved the problem that the same person was deemed to have fallen several times by not detecting it until it was detected on the left again.
 
-<img src ="https://user-images.githubusercontent.com/63892932/120920676-ee799080-c6fa-11eb-9207-854af4b0ad5a.png" width = "350">
+<img src ="https://user-images.githubusercontent.com/63892932/120920676-ee799080-c6fa-11eb-9207-854af4b0ad5a.png" width = "250">
 
 And additionally, when a fall was detected, the camera was uploaded to the database, such as the Han River Bridge, Mapo Bridge, and visual information when it fell.
 
 
-<img src ="https://user-images.githubusercontent.com/63892932/120920723-38fb0d00-c6fb-11eb-9afd-f23a713baea6.png" width = "800">
+<img src ="https://user-images.githubusercontent.com/63892932/120920723-38fb0d00-c6fb-11eb-9afd-f23a713baea6.png" width = "700">
 
 **And as for the performance of detail,**
 When comparing how well each detected object is, the cup took a long time, and the human detail was the best.
