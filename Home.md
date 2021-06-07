@@ -20,7 +20,7 @@ The Han River is a popular resting place, but there are often people who make tr
 
 <img src="https://user-images.githubusercontent.com/64126706/114375943-27482e00-9bc0-11eb-81b3-292386bf75b1.png" width="300">
 <img src="https://user-images.githubusercontent.com/64126706/114375996-34fdb380-9bc0-11eb-97be-5006d3e22687.png" width="300">
-<img src="https://user-images.githubusercontent.com/64126706/115989981-ead2f400-a5fb-11eb-8d7d-0ff7ab26b170.png" width="200">
+<img src="https://user-images.githubusercontent.com/64126706/115989981-ead2f400-a5fb-11eb-8d7d-0ff7ab26b170.png" width="100">
 
 
 
