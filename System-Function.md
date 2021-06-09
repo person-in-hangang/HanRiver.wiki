@@ -76,7 +76,7 @@ This picture and location info of fallen point are sent to server.
 > Tracker performance was important to track the falling person well. Therefore, we chose CSRT, the best performing tracker, after trying all 8 trackers provided in openCV 3.4.8. Several trackers, such as MedianFlow and KCF, missed objects while tracking or failed to follow fast-moving objects to the end. However, CSRT does not miss objects and follows objects that move fast without any problems.
 
 # Server
-We implemented Server using [open source](https://github.com/mks0601/3DMPPE_ROOTNET_RELEASE) [3]. On the server, it manages everything in an integrated way on the server. Communication is possible through the server, and when information is exchanged, everything goes through the server.
+We implemented Server using [open source](https://github.com/mks0601/3DMPPE_ROOTNET_RELEASE) [3] & [open source](https://github.com/mks0601/3DMPPE_ROOTNET_RELEASE) [4]. On the server, it manages everything in an integrated way on the server. Communication is possible through the server, and when information is exchanged, everything goes through the server.
 
 <img src ="https://user-images.githubusercontent.com/32676310/120095702-485de180-c162-11eb-87cb-b9a210c5d26f.png" width = "350">
 
@@ -98,7 +98,7 @@ The second, the pose estimation part takes a feature map from the backbone part 
 
 ### PAR
 
-We implemented PAR-Pedestrian Attribute Recognition using [open source](https://github.com/valencebond/Strong_Baseline_of_Pedestrian_Attribute_Recognition13) [4]. 
+We implemented PAR-Pedestrian Attribute Recognition using [open source](https://github.com/valencebond/Strong_Baseline_of_Pedestrian_Attribute_Recognition13) [5]. 
 
 
 <img src="https://user-images.githubusercontent.com/63892932/120917739-d0f0fa80-c6eb-11eb-8596-757eac133bc3.png" width="500">
